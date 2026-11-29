@@ -89,7 +89,7 @@
                     "useBottomMargin": false
                 },
                 {
-                    "class": "DepictionMarkdownView",y
+                    "class": "DepictionMarkdownView",
                     "markdown": "新玩具。",
                     "useRawFormat": true
                 }
