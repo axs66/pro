@@ -3231,15 +3231,15 @@ Architecture: iphoneos-arm64
 Maintainer: 怂皮花蛋
 Depends: mobilesubstrate
 Filename: ./debs/com.Axs.kuropet_1.10.14_iphoneos-arm64.deb
-Size: 687120
-MD5sum: 7d258f5a63890b3e9bf28629169331e1
-SHA1: 43ca0009d108e1970c20312e99e3936a07e2fe9e
-SHA256: e655bd839cf7bef7c2e7efde85ac740c7afc369198a210e5a783e3594f7ed611
+Size: 687076
+MD5sum: 582762738dceaf9fb96022a05b3f6fdc
+SHA1: f36f20af8d43aa3bb8945123b721f1bbd4304f8c
+SHA256: 43a6d732cf765d3b2cc8bacce0883ecc0fea85cbeba0606559268c4bc5d17a86
 Section: 微信插件
 Description: KuroCat桌宠（注入 com.tencent.xin 微信）。兼容 MonkeyPet KuroCat桌宠 JSON 素材规范，内置香蕉哥 + 和服狐娘 + 粉猫妹 + 紫猫妹 + 暗黑天使 五套素材；分层渲染 + 呼吸/眨眼/摇尾/睡觉，真实输入驱动手敲键盘与键帽高亮；wcplugins 插件归纳开关；Documents/KuroPet/ 可放自定义 JSON 素材。
 Author: 怂皮花蛋
 Icon: https://axs66.github.io/pro/icon/wechat.png
-Name: KuroCat桌�
+Name: KuroCat
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/kuropet/js.json
 
 Package: com.Axs.laetus
@@ -9251,6 +9251,31 @@ Icon: https://axs66.github.io/pro/icon/minifilza.png
 Name: MiniFilza 悬浮文件管理
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/minifilza/js.json
 
+Package: com.axs.mkfont
+Version: 5.2.0-3
+Architecture: iphoneos-arm64
+Maintainer: Hmmzzz
+Installed-Size: 2760
+Depends: firmware (>= 16.0), uikittools
+Conflicts: com.nan.bindfs, cn.zqbb.hello.mnt
+Filename: ./debs/com.axs.mkfont_5.2.0-3_iphoneos-arm64.deb
+Size: 530152
+MD5sum: d4be3927b2c2128d2448ce9b1e4bacae
+SHA1: e03eb785a16f0a038db0eff52617078d8f84e25f
+SHA256: 34e35ab7341fe251fd316be11fa4a9e20dd36b095b1794665b9ef0ccb8fca43d
+Section: Tweaks
+Homepage: https://hmmzzz.github.io/repo/
+Description: iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+ 可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
+ 将字体安全应用到整个系统，也可以随时恢复系统默认字体。
+ .
+ MarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后
+ 自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。
+Author: Hmmzzz
+Icon: https://axs66.github.io/pro/icon/a-font.png
+Name: MarkFont
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/font/js.json
+
 Package: com.axs.newfeature.core
 Version: 5.2.0-406
 Architecture: iphoneos-arm64
@@ -10819,6 +10844,33 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/touchtrail.png
 Name: TouchTrail
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/touchtrail/js.json
+
+Package: com.axs.tweakshub
+Version: 5.2.0-103
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 796
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
+Filename: ./debs/com.axs.tweakshub_5.2.0-103_iphoneos-arm64.deb
+Size: 92294
+MD5sum: aa575d85684377af6740b148a9e50beb
+SHA1: 77a46ae3f385f8739f20e8a48729b2dfdd258b8d
+SHA256: 8f4e54aa9761ae4660cdbf8f3d4bc0cc9d693bd281f4c82394ce2c9e0b4b6aba
+Section: Axs-Tweaks
+Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
+ * 设置首页同组并排两个入口：越狱插件 + 应用软件
+ * 自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置
+ * 越狱插件面板递归聚合所有已装插件设置
+ * 应用软件面板收录第三方 App 设置入口（点击仍进原生设置页）
+ * 支持 Prefs:root=TWEAKS_CELL / TWEAKS_APPS_CELL 深链直达
+ * 「附加功能」新增屏蔽部件与维修记录（隐藏非原装电池、维修记录相关提示行）
+ * 「附加功能」新增屏蔽系统更新提示（隐藏设置首页「现有 iOS xx 可用」行）
+ * 「附加功能」新增自定义插件名称与图标，图标放进 /var/mobile/Axs/TweaksHub/ 即可用
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/tweakshub.png
+Name: TweaksHub
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-58
