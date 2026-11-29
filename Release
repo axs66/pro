@@ -1,20 +1,20 @@
-Origin: axs66
-Label: Axs 源
+Origin: 
+Label: 
 Suite: stable
 Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Codename: axs
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
-Description: https://axs66.github.io/pro
-Date: Sun, 29 Nov 2026 23:08:41 +0800
+Description: 
+Date: Sun, 29 Nov 2026 23:25:04 +0800
 NotAutomatic: No
 
 MD5Sum:
- 8be26cac28315a6e53ff2ab39f2330d1 1358 Packages
- 6926b3d7922b265010e8f5a2190c5345 783 Packages.gz
+ 5ce78fea972e145849b493f9cfdca71b 1358 Packages
+ 726c2479f853d420cde0191c1c4e5e85 780 Packages.gz
 SHA1:
- 892e82d8fd767a76feca0585c7254dd1c0468f2a 1358 Packages
- 5e184808ce4bd7ce7aa95ac608a0102f78dcf3a2 783 Packages.gz
+ 676a9354d0b4311c4422839ffdf239e9ec7e0f0e 1358 Packages
+ 4f0f584f43ce43ac23cfd9dafc5b055309b37180 780 Packages.gz
 SHA256:
- c8d88fa54c6711f4860375c75e2f67e191d66354899e14234d92fdeb3278d99e 1358 Packages
- b52abbec4c9cbf700820696a2cf50df22be6a3d517daf1994b040df819028640 783 Packages.gz
+ af8d4f60539c9e3b23c6e8c94bdb23f324eb14d38fbe1ac7e2e2d2234a7e433d 1358 Packages
+ fb1ed7d94ae3e89207c98e8fee9175380c251ccb9e2ebef7bdacf83b878a0bc9 780 Packages.gz
