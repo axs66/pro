@@ -8084,24 +8084,6 @@ Name: CPU Free
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
 
 Package: com.axs.debpush
-Version: 5.2.0-4
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 376
-Depends: firmware (>= 15.0), dpkg
-Filename: ./debs/com.axs.debpush_5.2.0-4_iphoneos-arm64.deb
-Size: 66814
-MD5sum: dc0a6a40cba382d871d0b499c4237a0d
-SHA1: fd77996195da296b078d5e4cb3dde806e331e0f8
-SHA256: 14dc76c8caf541fdac4dad5265898a13be508a39dc31adfee13dc377f20c6198
-Section: Axs-Tweaks
-Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/debpush.png
-Name: DebPush
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
-
-Package: com.axs.debpush
 Version: 5.2.0-5
 Architecture: iphoneos-arm64
 Maintainer: Axs
