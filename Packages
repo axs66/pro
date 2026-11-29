@@ -9268,6 +9268,31 @@ Icon: https://axs66.github.io/pro/icon/minifilza.png
 Name: MiniFilza 悬浮文件管理
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/minifilza/js.json
 
+Package: com.axs.mkfont
+Version: 5.2.0-4
+Architecture: iphoneos-arm64
+Maintainer: Hmmzzz
+Installed-Size: 2760
+Depends: firmware (>= 16.0), uikittools
+Conflicts: com.nan.bindfs, cn.zqbb.hello.mnt
+Filename: ./debs/com.axs.mkfont_5.2.0-4_iphoneos-arm64.deb
+Size: 527348
+MD5sum: fc2f608369c16f83b0338e26fcad2078
+SHA1: 3e88866756c6aeaefd28251afdaeaa2acfc6e66e
+SHA256: a12f4d21d9bd070b565e2137147ff9e0a35e50fdc1c96f540d0f32ef1a5c258c
+Section: Tweaks
+Homepage: https://hmmzzz.github.io/repo/
+Description: iOS 16+ 全局字体管理器，支持 conventional rootless 与 RootHide。
+ 可在 App 内导入 ZIP、TTF、TTC 和 OTF 字体，创建并切换多套字体方案，
+ 将字体安全应用到整个系统，也可以随时恢复系统默认字体。
+ .
+ MarkFont 使用只读字体镜像，不直接修改系统字体文件，并支持重新越狱后
+ 自动恢复已启用的字体。两种环境需要安装各自对应的软件包，请勿混装。
+Author: Hmmzzz
+Icon: https://axs66.github.io/pro/icon/a-font.png
+Name: MarkFont
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/font/js.json
+
 Package: com.axs.newfeature.core
 Version: 5.2.0-406
 Architecture: iphoneos-arm64
@@ -12919,6 +12944,24 @@ Description: Minimal design without compromise
 Depiction: https://axs66.github.io/pro
 Icon: https://img.chariz.cloud/icon/akara/icon@3x.png
 Name: Akara
+
+Package: com.tsangbaby.galaxy
+Version: 5.2.0-12
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 3500
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.tsangbaby.galaxy_5.2.0-12_iphoneos-arm64.deb
+Size: 766648
+MD5sum: 6e8f3c9bf5a077d23df6b53f219291d0
+SHA1: 466cba948876e35e118f4bee436268334b0d47d0
+SHA256: 86f84f4c109d7f89ec245b347b6775d0fa2764a139883215476714f57af6c7d7
+Section: Tweaks
+Description: 适用于 iOS 15 及更高版本的独立圆形应用启动器，支持Split Screen、PullOver X、Myrtle、FloatingView分屏打开。
+Author: Tsangbaby
+Icon: https://axs66.github.io/pro/icon/galaxy.png
+Name: Galaxy
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/galaxy/js.json
 
 Package: com.tsangbaby.galaxy
 Version: 5.2.0-6
