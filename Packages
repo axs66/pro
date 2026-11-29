@@ -58,6 +58,23 @@ Author: Dynastic
 Name: libflora插件依赖-Rootless
 Sponsor: Axs
 
+Package: com.0xkuj.safarix
+Version: 1.9.9.1
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.0xkuj.safarix_1.9.9.1_iphoneos-arm64.deb
+Size: 315028
+MD5sum: 3ba76a85e5c163a03ec18004c503c13f
+SHA1: acd1e824bec1376913ca4c8173a3706041d11fe0
+SHA256: 13c6be09542e98ee6472a58a375f055140e65a8e39ac36b9f8b9d080d4795b9d
+Section: 系统增强
+Description: 此插件为iPhone自带浏览器增强插件，功能非常的多，强烈建议用safari的用户下载！
+Author: 0xkuj
+Icon: https://axs666.github.io/pro/icon/safari.png
+Name: SafariX
+Sileodepiction: https://axs666.github.io/pro/sileodepiction/safarix/js.json
+
 Package: com.25mao.BubbleBox
 Version: 1.0-7
 Architecture: iphoneos-arm64
@@ -521,6 +538,24 @@ Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 微信通话录音
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/WCallRecorder/js.json
 
+Package: com.Axs.WCallRecorder
+Version: 1.1-3
+Architecture: iphoneos-arm64
+Maintainer: 花生米
+Installed-Size: 12444
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.Axs.WCallRecorder_1.1-3_iphoneos-arm64.deb
+Size: 3445376
+MD5sum: 8b2fa2ca7716dd095c53b297143841ef
+SHA1: 3a450ceb705ff173d8c23d11cd903ca7ca468007
+SHA256: 3c8741d02eebf31715e4ec3b36e674db1401580257ab0e83357e549a49b24231
+Section: 微信插件
+Description: 独立的微信通话录音机
+Author: 花生米
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Name: 微信通话录音
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/WCallRecorder/js.json
+
 Package: com.Axs.accode
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -754,6 +789,40 @@ Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/anuisance.png
 Name: Anuisance
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.Axs.apphide
+Version: 1.6.2
+Architecture: iphoneos-arm64
+Maintainer: A
+Pre-Depends: ellekit
+Filename: ./debs/com.Axs.apphide_1.6.2_iphoneos-arm64.deb
+Size: 172388
+MD5sum: f240520575c72dcdf10812a93c2ffb7c
+SHA1: 1c418877229b879e81dbef2db7244c53a73b7afb
+SHA256: 7adfd8a29f090e269c162691eb09d68cf6deca1bf1da3a650ae2dcdc4ffe583a
+Section: 破解插件
+Description: 隐藏越狱检测，授权可联系QQ:1197470660，可享受骨折
+Author: A
+Icon: https://axs66.github.io/pro/icon/apphide.png
+Name: AppHide
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/apphide/js.json
+
+Package: com.Axs.applock
+Version: 1.0.23
+Architecture: iphoneos-arm64
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.Axs.applock_1.0.23_iphoneos-arm64.deb
+Size: 33328
+MD5sum: 8e2d75233e5281fe6aa592aec06ff621
+SHA1: 310caf4bf0189fb10a39e82bba354b27d5ce706b
+SHA256: 66a985dd2353e8d0f3224e5d7c00ee3761ecfcc1bd73fe062b5894ad96ea4e23
+Section: Tweaks
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Icon: https://axs66.github.io/pro/icon/appstore.png
+Name: AppLock 应用锁
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/applock/js.json
 
 Package: com.Axs.appstoretroller
 Version: 0.0.1
@@ -2104,6 +2173,23 @@ Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 圆角动态装饰图
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
+Package: com.Axs.duodock
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: Hoangnguyen
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.Axs.duodock_1.0.5_iphoneos-arm64.deb
+Size: 25932
+MD5sum: 54b927cb1670836d8e8a1a462c36c0b8
+SHA1: 7ae7635e9fa0ed4bfef5fdb004852389a693e88a
+SHA256: c3e94243601ff3290de6bbf0dd2b7776705c11d418cfb79910c5eceb7d490f7c
+Section: Tweaks
+Description: 带有灵活的聚光灯搜索按钮的垂直右边缘药丸底座
+Author: Hoangnguyen
+Icon: https://axs66.github.io/pro/icon/duodock.png
+Name: DuoDock
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/duodock/js.json
+
 Package: com.Axs.dynamicfx
 Version: 1.0.7
 Architecture: iphoneos-arm64
@@ -3155,6 +3241,23 @@ Author: Mao <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 快斗
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.Axs.kuropet
+Version: 1.10.14
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: ./debs/com.Axs.kuropet_1.10.14_iphoneos-arm64.deb
+Size: 687120
+MD5sum: 7d258f5a63890b3e9bf28629169331e1
+SHA1: 43ca0009d108e1970c20312e99e3936a07e2fe9e
+SHA256: e655bd839cf7bef7c2e7efde85ac740c7afc369198a210e5a783e3594f7ed611
+Section: 微信插件
+Description: KuroCat桌宠（注入 com.tencent.xin 微信）。兼容 MonkeyPet KuroCat桌宠 JSON 素材规范，内置香蕉哥 + 和服狐娘 + 粉猫妹 + 紫猫妹 + 暗黑天使 五套素材；分层渲染 + 呼吸/眨眼/摇尾/睡觉，真实输入驱动手敲键盘与键帽高亮；wcplugins 插件归纳开关；Documents/KuroPet/ 可放自定义 JSON 素材。
+Author: 怂皮花蛋
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Name: KuroCat桌�
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kuropet/js.json
 
 Package: com.Axs.laetus
 Version: 3.5.1
@@ -4360,6 +4463,28 @@ Icon: https://axs66.github.io/pro/icon/qsyy.png
 Name: 汽水音乐
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/qsyy/js.json
 
+Package: com.Axs.qujiankuaima
+Version: 3.5.6-1
+Architecture: iphoneos-arm64
+Maintainer: AssitDev
+Installed-Size: 3488
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.Axs.qujiankuaima_3.5.6-1_iphoneos-arm64.deb
+Size: 537640
+MD5sum: 69e23c530267ed5c351d73ea5d43e87f
+SHA1: 32a4ad64f8226371051c4e5c2d90da1113b4bbf6
+SHA256: 7c3dd34911a4da3f7c65751a063d41f29d6f214120c834b4c6e3b5f1377e6159
+Section: Tweaks
+Priority: optional
+Description: 本机抓码清单 + 桌面悬浮入口 + 查件面板，数据只写本机 plist。
+ 通知投递 → 本机正则抓「取件码 / 取餐码 / 货架号 / 凭 XXXX 取件」及自定义关键词
+ → 识别菜鸟、丰巢、各家快递、美团 / 饿了么并归类去重 → 悬浮入口一键展开清单
+ → 点开清单：点一下复制、左滑已取 / 删除、筛选 → 剪贴板添加、新码顶部横幅。
+Author: AssitDev
+Icon: https://axs66.github.io/pro/icon/qujiankuaima.png
+Name: 取件快码 Assit
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/qujiankuaima/js.json
+
 Package: com.Axs.reachplayer
 Version: 2.6
 Architecture: iphoneos-arm64
@@ -4485,6 +4610,24 @@ Author: Paisseon
 Icon: https://axs66.github.io/pro/icon/reverie.png
 Name: Reverie
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/reverie/js.json
+
+Package: com.Axs.safesim
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 432
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.Axs.safesim_1.2_iphoneos-arm64.deb
+Size: 31248
+MD5sum: f1c2a78dc5d7fae2814e5b4ec1bad404
+SHA1: 6f2cdeae689bcb7865426e52bd56c17d324f2661
+SHA256: 37918de742195a42a714fb53308eba2d0522524e5ce0cf3a3e9281a16c93f72f
+Section: Tweaks
+Description: 在控制中心快速开启或关闭手机卡。
+Author: 半生年华
+Icon: https://axs66.github.io/pro/icon/safesim.png
+Name: SafeSIM
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/safesim/js.json
 
 Package: com.Axs.satella
 Version: 1.9.0
@@ -4631,6 +4774,27 @@ Author: dvntm & SINI
 Icon: https://axs66.github.io/pro/icon/ShowMyTouches.png
 Name: ShowMyTouches触摸轨迹
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.Axs.sileotranslate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: unknown
+Installed-Size: 87
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: ./debs/com.Axs.sileotranslate_1.0.0_iphoneos-arm64.deb
+Size: 8864
+MD5sum: b9bf45c754f7c7b56261d29edb6aa9a2
+SHA1: 1916be4f73a306f2f770cba7b0331c17d17b1f19
+SHA256: 6bfd79bd503bafa5d9a7516b23adda4e46996b8fa26ab161566eaf1adf1ba549
+Section: Tweaks
+Description: 长按 Sileo 包的介绍或更新日志，用系统翻译面板显示中文
+ 在 Sileo 的包详情页或更新日志里长按任意一段文字，即弹出系统翻译面板显示中文。
+ 已经是中文的段落会直接跳过，不弹任何东西。
+ 面板由系统翻译服务提供，支持拷贝译文、朗读、收藏。
+Author: unknown
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo 翻译
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileotranslate/js.json
 
 Package: com.Axs.singlevpn
 Version: 2.1-2
@@ -5732,6 +5896,24 @@ Author: 34306
 Icon: https://axs66.github.io/pro/icon/watched.png
 Name: watched
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.Axs.watchpairingcompat
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Charlie Leung
+Installed-Size: 3976
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.Axs.watchpairingcompat_0.1.0_iphoneos-arm64.deb
+Size: 774084
+MD5sum: eb43a785d02b7c3c76af69e61036b2d5
+SHA1: c91bc4bc9b35f6a7a67699a3692c209d5165d475
+SHA256: 190387d08b311149e436a87e5a3cf2d17520792fd5c73bce189111e628c35248
+Section: Tweaks
+Description: 仅在 iOS 17 上测试，并成功与watch OS 26.2、26.7和 27.2.1配对。安装插件后需要重启用户空间！
+Author: Charlie Leung
+Icon: https://axs66.github.io/pro/icon/watch.png
+Name: Watch 配对
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/watchpairingcompat/js.json
 
 Package: com.Axs.wcehance
 Version: 1.0-9
