@@ -1,20 +1,20 @@
-Origin: 
-Label: 
+Origin: Axs Repo
+Label: Axs Repo
 Suite: stable
 Version: 1.0
 Codename: axs
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
-Description: 
-Date: Sun, 29 Nov 2026 23:25:04 +0800
+Description: 自用插件分享, 有问题请卸载！！！
+Date: Mon, 30 Nov 2026 00:17:42 +0800
 NotAutomatic: No
 
 MD5Sum:
- 5ce78fea972e145849b493f9cfdca71b 1358 Packages
- 726c2479f853d420cde0191c1c4e5e85 780 Packages.gz
+ da7e98f7baa069cd218cf736f089debb 229677 Packages
+ 2102545c080459d8fc5426c848c11b55 63378 Packages.gz
 SHA1:
- 676a9354d0b4311c4422839ffdf239e9ec7e0f0e 1358 Packages
- 4f0f584f43ce43ac23cfd9dafc5b055309b37180 780 Packages.gz
+ 8961dc38fbd0ca621a360e8fde76e3538b932f52 229677 Packages
+ df5ddd96ab552ca8d3562760651d91addbd2d993 63378 Packages.gz
 SHA256:
- af8d4f60539c9e3b23c6e8c94bdb23f324eb14d38fbe1ac7e2e2d2234a7e433d 1358 Packages
- fb1ed7d94ae3e89207c98e8fee9175380c251ccb9e2ebef7bdacf83b878a0bc9 780 Packages.gz
+ cef36cd075735877d200e30de8b4100df50ea7a2d22adfb9df378b758ac70fb3 229677 Packages
+ 98efe3af1c640a1518f3ee3f66ec640bcf6f232196436037e3a9b4b3d88a8d1a 63378 Packages.gz
