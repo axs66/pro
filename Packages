@@ -4831,7 +4831,7 @@ Section: Tweaks
 Description: Small Notification Banners. Support iOS15+
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
-Name: SmallBanners 小通知横
+Name: SmallBanners 小通知横�
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.smallboards
@@ -5123,7 +5123,7 @@ MD5sum: 53b9d62dee2c999f79db02ff9a2c1d66
 SHA1: 6881a83780a6282812e8085860d16fcde629157d
 SHA256: 08e0c039ced8657262248bdb8c98bd50ff069c524f8ee1aed708b6112ae9bd65
 Section: 系统增强
-Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安
+Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安�
 Author: uz.ra
 Icon: https://axs66.github.io/pro/icon/steppy.png
 Name: Steppy 步数修改器
@@ -8082,6 +8082,60 @@ Author: Axs<qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 Name: CPU Free
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
+
+Package: com.axs.debpush
+Version: 5.2.0-5
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 372
+Depends: firmware (>= 15.0), dpkg
+Filename: ./debs/com.axs.debpush_5.2.0-5_iphoneos-arm64.deb
+Size: 64782
+MD5sum: 492240054fab7f9bc72681fb55494506
+SHA1: c1a2ee9eee04f9100120900506e37959a7e7550d
+SHA256: 4c2d822e3754ca1f002e2f8b896c9f56eb154096c55c7463ec20ca71bccba51c
+Section: Axs-Tweaks
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Name: DebPush
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
+Package: com.axs.debpush
+Version: 5.2.0-6
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 372
+Depends: firmware (>= 15.0), dpkg
+Filename: ./debs/com.axs.debpush_5.2.0-6_iphoneos-arm64.deb
+Size: 65374
+MD5sum: dd207cabed720c3e436083e30bc1a654
+SHA1: 4e66bebd373080891499bf297856ac95b4ca3ed5
+SHA256: acec1bf79d2d62f51339ed13b8a06636030a76abbe374830980ec392076dbd86
+Section: Axs-Tweaks
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Name: DebPush
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
+Package: com.axs.debpush
+Version: 5.2.0-7
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 568
+Depends: firmware (>= 15.0), dpkg
+Filename: ./debs/com.axs.debpush_5.2.0-7_iphoneos-arm64.deb
+Size: 101682
+MD5sum: 85c88f172936c2c1a1658333f007e336
+SHA1: 574e5618f013cd2fff1e27c504d7ddd178f5b8b1
+SHA256: 4595171b4ffc30bab459d8f4c8592566abcb43bfa75a471242dedbdae668096f
+Section: Axs-Tweaks
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Name: DebPush
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
 
 Package: com.axs.deskcat
 Version: 5.2.0-7
@@ -11117,7 +11171,7 @@ SHA256: d708197b7be865348fdc979b4e1366f22a58c58bdeb592b165caee3f9dbe28d0
 Section: Tweaks
 Description: 这是一款轻量级系统清理工具。
  1. 清除缓存、日志、临时文件和软件包残留，进行管理
- 2. 调整与启动守护进程，查找大文件和孤立的软件
+ 2. 调整与启动守护进程，查找大文件和孤立的软件�
  3. 可以按预定时间自动清洁。
 Author: xsxs18
 Icon: https://axs66.github.io/pro/icon/voidy.png
@@ -13289,40 +13343,4 @@ Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/o2pro.png
 Name: o2Pro
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/o2pro/js.json
-
-Package: com.axs.debpush
-Name: DebPush
-Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
-Maintainer: Axs
-Author: Axs
-Section: Axs-Tweaks
-Depends: firmware (>= 15.0), dpkg
-Icon: https://axs66.github.io/pro/icon/debpush.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
-Architecture: iphoneos-arm64
-Version: 5.2.0-6
-Installed-Size: 372
-Filename: debs/com.axs.debpush_5.2.0-6_iphoneos-arm64.deb
-Size: 65374
-MD5sum: dd207cabed720c3e436083e30bc1a654
-SHA1: 4e66bebd373080891499bf297856ac95b4ca3ed5
-SHA256: acec1bf79d2d62f51339ed13b8a06636030a76abbe374830980ec392076dbd86
-
-Package: com.axs.debpush
-Name: DebPush
-Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
-Maintainer: Axs
-Author: Axs
-Section: Axs-Tweaks
-Depends: firmware (>= 15.0), dpkg
-Icon: https://axs66.github.io/pro/icon/debpush.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
-Architecture: iphoneos-arm64
-Version: 5.2.0-7
-Installed-Size: 568
-Filename: debs/com.axs.debpush_5.2.0-7_iphoneos-arm64.deb
-Size: 101682
-MD5sum: 85c88f172936c2c1a1658333f007e336
-SHA1: 574e5618f013cd2fff1e27c504d7ddd178f5b8b1
-SHA256: 4595171b4ffc30bab459d8f4c8592566abcb43bfa75a471242dedbdae668096f
 
