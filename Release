@@ -1,9 +1,20 @@
-Origin: Axs Repo
-Label: Axs Repo
+Origin: axs66
+Label: Axs 源
 Suite: stable
 Version: 1.0
-Codename: axs
-Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 自用插件分享，有问题请卸载！！！
-Icon: https://apt.138686.xyz/CydiaIcon.png
+Description: https://axs66.github.io/pro
+Date: Sun, 29 Nov 2026 23:08:41 +0800
+NotAutomatic: No
+
+MD5Sum:
+ 8be26cac28315a6e53ff2ab39f2330d1 1358 Packages
+ 6926b3d7922b265010e8f5a2190c5345 783 Packages.gz
+SHA1:
+ 892e82d8fd767a76feca0585c7254dd1c0468f2a 1358 Packages
+ 5e184808ce4bd7ce7aa95ac608a0102f78dcf3a2 783 Packages.gz
+SHA256:
+ c8d88fa54c6711f4860375c75e2f67e191d66354899e14234d92fdeb3278d99e 1358 Packages
+ b52abbec4c9cbf700820696a2cf50df22be6a3d517daf1994b040df819028640 783 Packages.gz
