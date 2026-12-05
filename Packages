@@ -3143,24 +3143,6 @@ Name: Hello KeyboardAi
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardai/js.json
 
 Package: com.Axs.keyboardcat
-Version: 5.2.0-1
-Architecture: iphoneos-arm64
-Maintainer: A
-Installed-Size: 468
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Filename: ./debs/com.Axs.keyboardcat_5.2.0-1_iphoneos-arm64.deb
-Size: 46024
-MD5sum: 510c053e8b3daacc6c4cb9901c08f70c
-SHA1: f68c2278630aa63ccd3410170d258b702d3925fd
-SHA256: 8c18dcba29f9a7ef3975e8beaa417a676eb0a8999664283897f49e3f64b4f046
-Section: Tweaks
-Description: cool
-Author: A
-Icon: https://axs66.github.io/pro/icon/keyboardcat.png
-Name: KeyboardCat
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
-
-Package: com.Axs.keyboardcat
 Version: 5.2.0-2
 Architecture: iphoneos-arm64
 Maintainer: A
@@ -8948,6 +8930,24 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ips.png
 Name: IPSLog
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
+
+Package: com.axs.keyboardcat
+Version: 5.2.0-10
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.axs.keyboardcat_5.2.0-10_iphoneos-arm64.deb
+Size: 52734
+MD5sum: 016091b1dde1e483631ff4be346516e0
+SHA1: 4363a7f3b5a9a4c395eb9f1d0f27493f734ac929
+SHA256: 275800d6257862ffe4962ace92270e8b7e4f80a6f4b18d16a253d7589a442b2f
+Section: Axs-Tweaks
+Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Name: KeyboardCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-118
