@@ -3142,6 +3142,42 @@ Icon: https://axs66.github.io/pro/icon/keyboardai.png
 Name: Hello KeyboardAi
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardai/js.json
 
+Package: com.Axs.keyboardcat
+Version: 5.2.0-1
+Architecture: iphoneos-arm64
+Maintainer: A
+Installed-Size: 468
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.Axs.keyboardcat_5.2.0-1_iphoneos-arm64.deb
+Size: 46024
+MD5sum: 510c053e8b3daacc6c4cb9901c08f70c
+SHA1: f68c2278630aa63ccd3410170d258b702d3925fd
+SHA256: 8c18dcba29f9a7ef3975e8beaa417a676eb0a8999664283897f49e3f64b4f046
+Section: Tweaks
+Description: cool
+Author: A
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Name: KeyboardCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
+Package: com.Axs.keyboardcat
+Version: 5.2.0-2
+Architecture: iphoneos-arm64
+Maintainer: A
+Installed-Size: 898
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.Axs.keyboardcat_5.2.0-2_iphoneos-arm64.deb
+Size: 169832
+MD5sum: e24a096b8e15453cc627c378612e35f7
+SHA1: 53b0e1ee8afc122c2873867b4f7e1f7d6faa8273
+SHA256: 0a566aa16fdd7556d23f8f6e69d0995e2a1176be29d54eb246bcd64158b57517
+Section: Tweaks
+Description: cool
+Author: A
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Name: KeyboardCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.Axs.keyboardhook
 Version: 2.0-6+debug
 Architecture: iphoneos-arm64
