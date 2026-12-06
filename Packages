@@ -7101,6 +7101,25 @@ Icon: https://axs66.github.io/pro/icon/dy.png
 Name: AwemePro
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
 
+Package: com.axs.awemepro
+Version: 5.2.0-132
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 2640
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: ./debs/com.axs.awemepro_5.2.0-132_iphoneos-arm64.deb
+Size: 439388
+MD5sum: c8aed0d1999477500f188a5b3d7a13d9
+SHA1: 94f266f08fb8cf311f9d6ae2e64615ce2d99545f
+SHA256: b1680ef5a027bb57df3eedd66f1fba7bb6a18041f588e67d41309def3a36759f
+Section: Axs-Tweaks
+Priority: optional
+Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/dy.png
+Name: AwemePro
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
+
 Package: com.axs.axon
 Version: 5.2.0-55
 Architecture: iphoneos-arm64
