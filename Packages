@@ -8967,6 +8967,28 @@ Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Name: KeyboardCat
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.axs.keyboardcat
+Version: 5.2.0-19
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 588
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.axs.keyboardcat_5.2.0-19_iphoneos-arm64.deb
+Size: 76360
+MD5sum: 4dd3059ed1006068a305b42185d68d96
+SHA1: d74a7ab98ee05dc3fd1483e557fe4691c18406d6
+SHA256: 31877bdf788ed1acb79dbb7e2f8a69ac08af57909ad04d07bdffc4504771623c
+Section: Axs-Tweaks
+Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头。
+ * 按下不同位置的键，经典伸爪的小猫会转头看过去，瞳孔跟着按键和爪尖移动。收爪后回正，闲下来还会四处张望。
+ * 七种动画玩法：经典伸爪、小猫跳键、键帽探头、猫拳盖章、双爪合拍、尾巴扫键、猫耳弹泡。
+ * 在设置里可以把小猫调到原大小的 60%–150%，也可以换成橘猫、薄荷绿或莓果粉。选择「自动配色」可随系统深浅模式切换，并分别自定义身体、爪子、眼眶、瞳孔、胡须等部位的颜色。
+ * 支持系统键盘、百度输入法、微信输入法及其他输入法(自测)，可分别开启或关闭。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Name: KeyboardCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.axs.keyboardtools
 Version: 5.2.0-118
 Architecture: iphoneos-arm64
