@@ -8949,6 +8949,24 @@ Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Name: KeyboardCat
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.axs.keyboardcat
+Version: 5.2.0-13
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 468
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.axs.keyboardcat_5.2.0-13_iphoneos-arm64.deb
+Size: 58968
+MD5sum: 52204df4132a43aa90092f2936df7218
+SHA1: 0855320b2ba6d7c6809a25c5482afd5657dbdb75
+SHA256: 9c4d9adc8806f4695b318c2cec08fc91f7650c1fdd9856e3a2187dbe006604ac
+Section: Axs-Tweaks
+Description: 系统键盘上的一只小猫，跟随你点击的按键伸出猫爪。修复与KeyboardTools插件界面串台的bug。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
+Name: KeyboardCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
+
 Package: com.axs.keyboardtools
 Version: 5.2.0-118
 Architecture: iphoneos-arm64
