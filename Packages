@@ -2776,16 +2776,16 @@ Name: GlasscapeX
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
 
 Package: com.Axs.glasssuitex
-Version: 2.0-10
+Version: 2.0-9
 Architecture: iphoneos-arm64
 Maintainer: 陈庆
 Installed-Size: 7700
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: ./debs/com.Axs.glasssuitex_2.0-10_iphoneos-arm64.deb
-Size: 2637304
-MD5sum: e85bbe4a6c4a3e462af86beb3bc2b1d7
-SHA1: d314069412ae3cab258bccb5582c254f5efc967f
-SHA256: eed62bdb68f1609a7d9f323eb69756cc15ed619db73c3a99eff3e00ddd7bc348
+Filename: ./debs/com.Axs.glasssuitex_2.0-9_iphoneos-arm64.deb
+Size: 2638600
+MD5sum: 55c6ba3d3e900f613d008b1bf5ac0373
+SHA1: b2071fb0771d69aa6dcab22331f8c7e8cec22e16
+SHA256: 426897bdf9293345c443f26fa4b05bd66bb37d96fa604197f70d79d3832dc175
 Section: Tweaks
 Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
 Author: 陈庆
