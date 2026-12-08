@@ -2703,6 +2703,24 @@ Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 微信图标果冻动画
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/geltouch/js.json
 
+Package: com.Axs.glasssuitex
+Version: 1.5
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: ./debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
+Size: 2644764
+MD5sum: 7fe384d7d35fb2087cc872620abe2a0a
+SHA1: 90de6dc1a3878acd9400e2b8d5236ccbc52e327f
+SHA256: 6aaa9b183b02a7bc3591eef355609e5347bafa2aeb442d1a2717db0d3ecd357c
+Section: Tweaks
+Description: 陈庆格机狗的插件，什么垃圾也敢卖588元？？?
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Name: GlasscapeX
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
+
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -3300,6 +3318,23 @@ SHA1: f36f20af8d43aa3bb8945123b721f1bbd4304f8c
 SHA256: 43a6d732cf765d3b2cc8bacce0883ecc0fea85cbeba0606559268c4bc5d17a86
 Section: 微信插件
 Description: KuroCat桌宠（注入 com.tencent.xin 微信）。兼容 MonkeyPet KuroCat桌宠 JSON 素材规范，内置香蕉哥 + 和服狐娘 + 粉猫妹 + 紫猫妹 + 暗黑天使 五套素材；分层渲染 + 呼吸/眨眼/摇尾/睡觉，真实输入驱动手敲键盘与键帽高亮；wcplugins 插件归纳开关；Documents/KuroPet/ 可放自定义 JSON 素材。
+Author: 怂皮花蛋
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Name: KuroCat
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kuropet/js.json
+
+Package: com.Axs.kuropet
+Version: 1.14.11
+Architecture: iphoneos-arm64
+Maintainer: 怂皮花蛋
+Depends: mobilesubstrate
+Filename: ./debs/com.Axs.kuropet_1.14.11_iphoneos-arm64.deb
+Size: 955956
+MD5sum: 547fb1b6e04af75b77300e25a6cc7f75
+SHA1: 1953960a3fab3ec4ffb4d1c733ff87362ae9d6a7
+SHA256: 9ea5da72ed68c6ffd6f20f16f0d332023cd1b361b6986d01f6e727b11f0e44ca
+Section: 微信插件
+Description: KuroCat桌宠（只注入 com.tencent.xin 微信）。内置 12 只 canvas 绘制猫猫（小黑猫/布偶猫/大橘猫/三花猫/奶牛猫/暹罗猫/灰猫/白猫/德文猫/美短猫/狸花猫/大肥鱼），打字跟手敲键盘、猛滑握鼠标、闲置彩蛋、密码防偷窥、多猫交接、锁定位置（拖不动·不游走）、隐藏猫猫（摇一摇恢复）、仅聊天界面显示、黑白设置面板；wcplugins 插件归纳开关。
 Author: 怂皮花蛋
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: KuroCat
@@ -9407,6 +9442,24 @@ Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
 
+Package: com.axs.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: ./debs/com.axs.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 511432
+MD5sum: 8b0e3118868c7c075874217bc701dfdf
+SHA1: 05bcd305485a4f16403de848d25bd5334abd7210
+SHA256: d82cd474a9974960a84194585648ae786dfed07b4a418e64b68a230298d0dad3
+Section: Tweaks
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
+Name: CCPrimeX
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
+
 Package: com.axs.lockplayer
 Version: 5.2.0-10
 Architecture: iphoneos-arm64
@@ -12534,6 +12587,21 @@ Author: jumping8
 Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
 Name: Thermaldetect 耗电分析
 
+Package: com.jumping.wxcallmute
+Version: 1.0.47
+Architecture: iphoneos-arm64
+Maintainer: jumping
+Depends: firmware (>= 14.0)
+Filename: ./debs/com.jumping.wxcallmute_1.0.47_iphoneos-arm64.deb
+Size: 110848
+MD5sum: 459637d7f1b435746a67d482e46716a7
+SHA1: 29eda2fc8ea41cccc6840f0948c9378373da6f01
+SHA256: 3295c97937894568ad556f1158a217b5cac68e0879263ee3bc2c338173f63bb3
+Section: Tweaks
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Author: jumping
+Name: 微信通话助手
+
 Package: com.ketty.meowtimemachine
 Version: 0.0.1-106+debug
 Architecture: iphoneos-arm64
@@ -13289,6 +13357,26 @@ SHA1: 466cba948876e35e118f4bee436268334b0d47d0
 SHA256: 86f84f4c109d7f89ec245b347b6775d0fa2764a139883215476714f57af6c7d7
 Section: Tweaks
 Description: 适用于 iOS 15 及更高版本的独立圆形应用启动器，支持Split Screen、PullOver X、Myrtle、FloatingView分屏打开。
+Author: Tsangbaby
+Icon: https://axs66.github.io/pro/icon/galaxy.png
+Name: Galaxy
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/galaxy/js.json
+
+Package: com.tsangbaby.galaxy
+Version: 5.2.0-13
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 3468
+Depends: firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.tsangbaby.galaxy_5.2.0-13_iphoneos-arm64.deb
+Size: 765372
+MD5sum: 33824994912039c15bbf11f2f2fded73
+SHA1: dba76fe9dfc97ff029f43345351e1bf62f206226
+SHA256: 0c2ea43b2041a39495c75de8b6ed6c8eb802ea3bb6cc3741de2e51c719109de7
+Section: Tweaks
+Description: 适用于 iOS 15 及更高版本的独立圆形应用启动器，支持Split Screen、PullOver X、Myrtle、FloatingView分屏打开。
+ * 新增支持Split Screen分屏
+ * 新增支持系统url深连接触发
 Author: Tsangbaby
 Icon: https://axs66.github.io/pro/icon/galaxy.png
 Name: Galaxy
