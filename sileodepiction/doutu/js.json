@@ -10,7 +10,7 @@
             "views": [
                 {
                     "text":"✈分享频道",
-                    "action":"https://t.me/wxfx8",
+                    "action":"https://t.me/wxfx6",
                     "openExternal": 1,
                     "class":"DepictionButtonView"
                 }, 
