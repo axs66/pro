@@ -822,6 +822,24 @@ Icon: https://axs66.github.io/pro/icon/appstore.png
 Name: AppLock 应用锁
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/applock/js.json
 
+Package: com.Axs.appsession
+Version: 0.8.11
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 1726
+Depends: firmware (>= 14.0), firmware (<< 18.0), mobilesubstrate (>= 0.9.5000), uikittools
+Filename: ./debs/com.Axs.appsession_0.8.11_iphoneos-arm64.deb
+Size: 688864
+MD5sum: 41582151e6692743d1ca0580b8c4b18d
+SHA1: 6cdfa7cc195e8e878bc8a8a210fcca98dfd32a18
+SHA256: 3fdd0e06164d15d7b077d41e4af3e4aacd3070aeea756c02538269e957d1e5f5
+Section: Tweaks
+Description: 单应用演示与可选录屏 / App demos with optional recording将设备保持在指定 App，适合直播、游戏、产品演示和临时借用。APP演示(App Demo)可在打开指定应用时进入演示模式，限制返回桌面、切换应用、打开控制中心和通知中心、唤起 Siri 以及跨应用跳转，让操作集中在当前 App。
+Author: Erik
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appdemoDp
+Icon: file:///var/jb/Applications/AppSessionLauncher.app/AppIcon60x60@2x.png
+Name: AppDemo 演示
+
 Package: com.Axs.appstoretroller
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2221,6 +2239,24 @@ Icon: https://axs66.github.io/pro/icon/dynamicfx.png
 Name: DynamicFX
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
 
+Package: com.Axs.dynamicfx
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: ./debs/com.Axs.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107800
+MD5sum: 5470fd2cca1f8fc899add9b88cdc7cde
+SHA1: 66fa4e7ddf006055701f547f18d34bb33205620a
+SHA256: 602da800aded3e49dc9261bfca4262ac009ab2781f6c6cc6b14e5f80ceddeafb
+Section: 灵动岛
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/dynamicfx.png
+Name: DynamicFX
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
+
 Package: com.Axs.dynamicislandanimation
 Version: 1.1.8
 Architecture: iphoneos-arm64
@@ -2739,6 +2775,24 @@ Icon: https://axs66.github.io/pro/icon/glasssuitex.png
 Name: GlasscapeX
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
 
+Package: com.Axs.glasssuitex
+Version: 2.0-10
+Architecture: iphoneos-arm64
+Maintainer: 陈庆
+Installed-Size: 7700
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: ./debs/com.Axs.glasssuitex_2.0-10_iphoneos-arm64.deb
+Size: 2637304
+MD5sum: e85bbe4a6c4a3e462af86beb3bc2b1d7
+SHA1: d314069412ae3cab258bccb5582c254f5efc967f
+SHA256: eed62bdb68f1609a7d9f323eb69756cc15ed619db73c3a99eff3e00ddd7bc348
+Section: Tweaks
+Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
+Author: 陈庆
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Name: GlasscapeX
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
+
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -3232,6 +3286,24 @@ Author: baiy
 Icon: https://axs66.github.io/pro/icon/keyboardhook.png
 Name: Keyboard 系统输入法自定义
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardhook/js.json
+
+Package: com.Axs.keyboardport
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 908
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.Axs.keyboardport_1.1.1_iphoneos-arm64.deb
+Size: 249596
+MD5sum: 1b3338d3ff2aa08e3e544f973a2b4cdd
+SHA1: 1b166d985f1ddd85418ef0a2ab46eb43f5a5ba59
+SHA256: 610d9d60ac6baff2ddee5576b3be454e190276200b443e2c118a673447f83d74
+Section: Tweaks
+Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
+Author: zqbb
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+Name: KeyboardPort
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
 
 Package: com.Axs.keyboards
 Version: 3.0
@@ -4471,6 +4543,25 @@ Author: 黑猫
 Icon: https://axs66.github.io/pro/icon/qsyy.png
 Name: 汽水歌词
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/qsyy/js.json
+
+Package: com.Axs.qjsy
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 2392
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: ./debs/com.Axs.qjsy_1.0.0_iphoneos-arm64.deb
+Size: 464196
+MD5sum: 0e00cca83b4cae1ee45e63a5ed4474c0
+SHA1: d5962983d523f761850dc4a99b6c77cca7afbbdc
+SHA256: 773441ea853a85f7828ba783ae90e7ad7dcc64cb19f3e53aa3279bc49e338d51
+Section: Tweaks
+Description: 全局水印纯净无授权版本
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+Name: SnapFrame
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.qjsy
 Version: 4.1.6-end
@@ -13492,6 +13583,22 @@ Dev: xybp888
 Icon: https://axs66.github.io/pro/icon/perfectdynamiclsland.png
 Name: 灵动通知
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/perfectdynamiclsland/js.json
+
+Package: com.yechen.ccplayer
+Version: 1.7.599
+Architecture: iphoneos-arm64
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: ./debs/com.yechen.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309152
+MD5sum: 710af11f531e5b38cc84943992e2dc3a
+SHA1: 5081b9493cf9419f2e336f3322b422e71fefa2e0
+SHA256: 74096bebe60cb3dadc42f3ceb710238a8870bd6e01d219638af82f36c0b8f1bc
+Section: Tweaks
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Author: 夜辰
+Name: cc播放器
 
 Package: eg.anubistweaks.translux
 Version: 1.1.0
