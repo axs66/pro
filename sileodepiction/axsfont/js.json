@@ -96,7 +96,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "修复苹果地图闪退bug。",
                     "useRawFormat": true
-                }
+                },
                {
                     "class": "DepictionSubheaderView",
                     "title": "5.2.0-26",
