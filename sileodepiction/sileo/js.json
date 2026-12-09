@@ -84,17 +84,6 @@
             "views": [
                {
                     "class": "DepictionSubheaderView",
-                    "title": "5.2.0-24",
-                    "useBoldText": true,
-                    "useBottomMargin": false
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "新增对 roothide隐根设备 架构的支持。",
-                    "useRawFormat": true
-                },
-               {
-                    "class": "DepictionSubheaderView",
                     "title": "5.2.0-21",
                     "useBoldText": true,
                     "useBottomMargin": false
