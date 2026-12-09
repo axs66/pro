@@ -13769,6 +13769,40 @@ Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
+Package: org.coolstar.sileo
+Version: 5.2.0-24
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: ./debs/org.coolstar.sileo_5.2.0-24_iphoneos-arm64.deb
+Size: 2786456
+MD5sum: 6fc45f68253fb4e974148791583118a2
+SHA1: c937902d50851bd1003a9abb7fde0852a6a737be
+SHA256: ef9278214c30cd226c765effe95dca7841f9fd4f2505a1096ebee61c253ae091
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-24
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: ./debs/org.coolstar.sileo_5.2.0-24_iphoneos-arm64e.deb
+Size: 2785232
+MD5sum: 903879764747fff56ee064be119a97b1
+SHA1: fffbe84ca9e5dcca198a67406bef787b3c90c049
+SHA256: 6bfe9cdd29cb932eebf3b73a7f4927f59d65f271e4c48d9c9d6ea5325fe9089f
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
 Package: org.mr.voicechangerx-rootless
 Version: 2.4-136
 Architecture: iphoneos-arm64
