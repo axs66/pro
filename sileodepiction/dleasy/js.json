@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "Download social media pictures and videos.本插件可以下载各大视频软件里的视频，但是能不能有效，自己尝试，不要屏蔽插件注入APP！由Axs破解 ",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -84,5 +84,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

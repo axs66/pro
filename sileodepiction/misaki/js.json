@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "Customize your iOS 15 & 16 experience with Misaki. customization options to make your iPhone truly yours.",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -84,5 +84,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

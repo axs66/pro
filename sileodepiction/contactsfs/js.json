@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "通话来电全屏显示联系人预设头像。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

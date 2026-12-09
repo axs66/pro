@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "微信多功能插件",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -95,5 +95,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

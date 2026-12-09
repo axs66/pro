@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "模板iOS6系统的锁屏解锁声音，回顾经典",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -93,5 +93,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "通过传奇的 SwipeExpander 调整的完全重制，重塑您的键盘，专为现代 iOS 设计！ 可搭配源内汉化插件使用",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

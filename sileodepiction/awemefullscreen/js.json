@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "抖音全屏播放， 仅支持29.8.0上测试",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -84,5 +84,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

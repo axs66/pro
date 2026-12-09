@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "抖音插件，长期使用，真正无限制的使用！",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -88,5 +88,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

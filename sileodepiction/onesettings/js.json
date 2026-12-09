@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "对您的设置应用程序进行了极大的增强！比如越狱插件归纳，手机设置美化等",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -84,5 +84,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

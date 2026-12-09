@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "给灵动岛的外框内框添加自定义颜色，通知背景颜色等",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },
                {
                     "class": "DepictionScreenshotsView",
@@ -88,5 +88,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

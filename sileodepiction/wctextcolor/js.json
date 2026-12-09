@@ -107,12 +107,12 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 1.5\n增加弧度大小自定义。",
+                    "markdown": "### 1.5\n增加弧度大小自定义。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

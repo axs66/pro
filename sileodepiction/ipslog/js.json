@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "插件设置面板上一键查看与分析设备上的 .ips 崩溃日志，内置崩溃原因分析；若你遇见没有分析结论的日志，请到QQ群反馈：678055716。<br>1.崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志；<br>2.解析异常类型 / 异常码 / 触发线程 / 崩溃堆栈 / 二进制映像；<br>3.支持查看完整原文、复制任意字段、分享导出、删除单条与清空;<br>4.直达崩溃日志面板的URL深链接：Prefs:root=TWEAKS_CELL&path=IPSLog/Logs",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

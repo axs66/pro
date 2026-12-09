@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "像CoolCC一样，控制中心发光。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -95,5 +95,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

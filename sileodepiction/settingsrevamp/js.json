@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "Customize the ios settings page。越狱插件归纳，手机设置界面美化",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -99,5 +99,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

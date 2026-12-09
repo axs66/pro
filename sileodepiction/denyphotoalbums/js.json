@@ -107,12 +107,12 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 1.2.1\n1.优化相关内容。",
+                    "markdown": "### 1.2.1\n1.优化相关内容。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

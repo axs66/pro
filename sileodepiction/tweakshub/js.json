@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "集中收纳统一管理越狱插件与第三方 App 设置，支持插件排序、自定义名称和图标。<br>1.设置首页同组并排两个入口：越狱插件 + 应用软件；<br>2.自动隐藏其他插件的首页独立入口，整组收纳系统第三方 App 设置；<br>3.越狱插件面板递归聚合所有已装插件设置；<br>4.支持深链直达： Prefs:root=TWEAKS_CELL 或者 Prefs:root=TWEAKS_APPS_CELL <br>5.支持屏蔽部件与维修记录；<br>6.支持屏蔽系统更新提示。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

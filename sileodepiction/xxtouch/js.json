@@ -107,12 +107,12 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 5.0\n初始发布。",
+                    "markdown": "### 5.0\n初始发布。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

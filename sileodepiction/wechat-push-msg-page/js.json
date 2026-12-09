@@ -103,12 +103,12 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 0.0.4\n修复一些已知问题。",
+                    "markdown": "### 0.0.4\n修复一些已知问题。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

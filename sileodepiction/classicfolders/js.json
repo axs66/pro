@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "让 iOS 15+ 的桌面文件夹按经典 macOS 风格原位展开。<br>1.点开文件夹时在图标原位弹出半透明玻璃面板，桌面图标随面板重排、淡出；<br>2.支持重命名、轻点空白关闭、启动应用自动收起；<br>3.支持自定义背景(图片、gif、视频)格式。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "1.桌面图标上滑或长按菜单即可呼出应用数据窗口。<br>2.优化卸载逻辑改为真实卸载不保留数据。<br>3.新增“附加功能”持续增加功能中...",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -121,5 +121,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

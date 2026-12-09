@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "适用于 iOS 15 及更高版本的独立圆形应用启动器，支持Split Screen、PullOver X、Myrtle、FloatingView分屏打开。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

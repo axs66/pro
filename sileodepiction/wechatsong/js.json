@@ -103,33 +103,33 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 2.5.5\n1.点歌封面自定义，结合源里面的抖音音频url插件，可以实现在微信点歌，播放你选择抖音音乐。操作方法见抖音音频url插件。",
+                    "markdown": "### 2.5.5\n1.点歌封面自定义，结合源里面的抖音音频url插件，可以实现在微信点歌，播放你选择抖音音乐。操作方法见抖音音频url插件。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 2.3\n1.修复配置可能重置的问题。",
+                    "markdown": "### 2.3\n1.修复配置可能重置的问题。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 2.1\n1.增加5个备选项。\n2.接入懒猫的插件管理。\n3.微信助手工具栏可以添加快捷方式。",
+                    "markdown": "### 2.1\n1.增加5个备选项。\n2.接入懒猫的插件管理。\n3.微信助手工具栏可以添加快捷方式。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 1.0.1\n1.将mikoto和黄白点歌的全部接口写入了插件。",
+                    "markdown": "### 1.0.1\n1.将mikoto和黄白点歌的全部接口写入了插件。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

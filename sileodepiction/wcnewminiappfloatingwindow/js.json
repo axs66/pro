@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "仅支持微信 8.0.54，iOS 16及以上。+86号码强制激活“通行密钥”补丁（该功能原生仅支持海外号码，补丁强制86+ 用户使用）。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -95,5 +95,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

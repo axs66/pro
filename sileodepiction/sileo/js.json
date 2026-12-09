@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "在 v2.5.1 原版基础上增加一些实用功能：<br>1.新增自动保存插件包、直接下载 deb、指定deb版本下载；<br>2.新增插件包大小显示；<br>3.移除原版插件中不生效的屏蔽更新，采用新的屏蔽更新逻辑。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

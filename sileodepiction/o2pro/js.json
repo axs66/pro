@@ -119,12 +119,12 @@
             "views": [
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "### 18.9-17-4\n1.新增小折叠/URL 分屏/导播台预览。\n2.此版本对内测用户支持了悬浮键盘功能，iOS15/16/17都支持。",
+                    "markdown": "### 18.9-17-4\n1.新增小折叠/URL 分屏/导播台预览。\n2.此版本对内测用户支持了悬浮键盘功能，iOS15/16/17都支持。"
                 },
                 {
                     "class": "DepictionSeparatorView"
                 }
             ]
         }
-    ],
+    ]
 }

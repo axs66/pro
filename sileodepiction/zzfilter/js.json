@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "转转筛选助手。<br>1.先输入需要搜索的商品名称，进入页面后，长按悬浮球（或点击悬浮图标中「开始爬取」）自动抓取全数据；<br>2.可按机型/电池/系统版本/成色/内存筛选；<br>3.支持单条复制链接、单条打开详情页与一键复制全部链接 。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",

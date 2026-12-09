@@ -23,7 +23,7 @@
                {
                     "class": "DepictionMarkdownView",
                     "markdown": "微信文字转语音插件,安装成功后，在微信设置打开,聊天页面输入 ys 唤出菜单。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },      
                {
                     "class": "DepictionScreenshotsView",
@@ -95,5 +95,5 @@
                 }
             ]
         }
-    ],
+    ]
 }

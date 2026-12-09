@@ -23,7 +23,7 @@
                 {
                     "class": "DepictionMarkdownView",
                     "markdown": "专业的 iOS 全局水印&套壳『截屏.录屏』增强工具。<br>1.录屏套壳渲染极快。<br>2.渲染过程中手机不发烫。<br>3.插件不需要任何依赖。<br>4.本插件是目前市面上最好的录屏套壳渲染工具。<br>5.付费插件，65缘，需要请联系微信VCR66T。",
-                    "useRawFormat": true,
+                    "useRawFormat": true
                 },
                 {
                     "class": "DepictionScreenshotsView",
