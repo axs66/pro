@@ -8363,6 +8363,24 @@ Name: CPU Free
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
 
 Package: com.axs.debpush
+Version: 5.2.0-12
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 608
+Depends: firmware (>= 15.0), dpkg
+Filename: ./debs/com.axs.debpush_5.2.0-12_iphoneos-arm64.deb
+Size: 103986
+MD5sum: cd7bc2151212f58fa33568d554ea7680
+SHA1: 59b4d0fbc1be9a00f92323c08bff15f3831c512a
+SHA256: 7a8222d8a5d36556791c4cfa7d918a31eb88610d627fc13ab6abb2bd9abe9f4e
+Section: Axs-Tweaks
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Name: DebPush
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
+Package: com.axs.debpush
 Version: 5.2.0-5
 Architecture: iphoneos-arm64
 Maintainer: Axs
@@ -13762,6 +13780,40 @@ Size: 2787004
 MD5sum: 46976b4a828dfa1864b78ccbcb9c3f85
 SHA1: 361bcb68689016645c671e31a38272c67dcd17b1
 SHA256: b277442a1ceffccd07ad18c21a7d4461f0f6eb0456987101f3a6cae85a889241
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-27
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: ./debs/org.coolstar.sileo_5.2.0-27_iphoneos-arm64.deb
+Size: 2793368
+MD5sum: 2ff3789bfdcbfdb66c657cb557083375
+SHA1: 6f40aede4eb7776326879d79c5c06fab1e94aad5
+SHA256: c58150953f79fb5346b8012febfacb0262c5ec32bb4dda68b8b4b790240b29d9
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-27
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: ./debs/org.coolstar.sileo_5.2.0-27_iphoneos-arm64e.deb
+Size: 2833628
+MD5sum: 2838ef880ade8122cf54dc097d76fc2f
+SHA1: dbe4cbca9a9d01ff37f13ced5b1d47bf56ae0afb
+SHA256: fda891ce2ad69cedab748f27b612d586ca703c14ef295fc9d869cb90eab331a9
 Section: Axs-Tweaks
 Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
 Author: Amy While & Axs <me@anamy.gay>
