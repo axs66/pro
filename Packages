@@ -7432,6 +7432,24 @@ Name: AxsFont
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
 
 Package: com.axs.axsfont
+Version: 5.2.0-32
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 444
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.axs.axsfont_5.2.0-32_iphoneos-arm64.deb
+Size: 40292
+MD5sum: 9e8fac4888bb11c727c79f02fcca6f54
+SHA1: 45e4083caedd9fcecae4234202d53100e02641d1
+SHA256: 7ccaa4f97cc8642759c3f6823690128931844c4fbf0a85c07e9cc2a422b2d920
+Section: Axs-Tweaks
+Description: 全局加载系统字体,直接插件面板导入字体,设置后部分用户需注销2次生效,省去烦人的挂载操作。
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/a-font.png
+Name: AxsFont
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
+
+Package: com.axs.axsfont
 Version: 5.2.0-9
 Architecture: iphoneos-arm64
 Maintainer: Axs
@@ -13733,6 +13751,22 @@ Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo 无根
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-21
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: ./debs/org.coolstar.sileo_5.2.0-21_iphoneos-arm64.deb
+Size: 2787704
+MD5sum: 4619fcc3ef8cf192b1b01f189c894bb0
+SHA1: b766678f781896376987f27ce31671f71d737b78
+SHA256: 09b825d2bef905e50a7cb7fc222452c07228391093e476e96bd77833c0df9fd8
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo
 
 Package: org.mr.voicechangerx-rootless
 Version: 2.4-136
