@@ -805,24 +805,6 @@ Icon: https://axs66.github.io/pro/icon/anuisance.png
 Name: Anuisance
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
-Package: com.Axs.appicondance
-Version: 1.0-1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 352
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.Axs.appicondance_1.0-1_iphoneos-arm64.deb
-Size: 63588
-MD5sum: 3bfb42929a0eea3f81a01978bfcae106
-SHA1: f1561a460b21d8343e9f42001ecb0a68700d9862
-SHA256: 7dc2a0a2a48302bfa18d4b6eb51391f1f203db6d9a400a1e09d2da7499bdbe1e
-Section: Tweaks
-Description: 无设置项，安装生效，摇晃手机触发效果，再摇晃一次恢复原样。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/appicon.png
-Name: 桌面图标跳舞
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/appicondance/js.json
-
 Package: com.Axs.applock
 Version: 1.0.23
 Architecture: iphoneos-arm64
@@ -2421,25 +2403,6 @@ Author: Nebbs + Max Bridgland
 Name: Edge2跑马灯
 Sponsor: Axs
 
-Package: com.Axs.edgering
-Version: 1.1.1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 1846
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.Axs.edgering_1.1.1_iphoneos-arm64.deb
-Size: 521240
-MD5sum: 97b4300fba72118f22142e8667d36b28
-SHA1: 9761d6ceea200fba6d4bbb3fd46000e6732956d0
-SHA256: 292c959dfaebf7dc7978141da4cf2cd69cf4e2c8131acce94b5556e06f42c32e
-Section: Tweaks
-Description: 来电边缘灯效，支持多种动画与联系人专属效果。支持跑马、呼吸、扩散、双向流光和彩虹动画，可自定义颜色与参数、配置联系人专属效果，并提供实时预览和中英文界面
-Author: Erik
-Depiction: https://axs66.github.io/pro
-Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
-Name: EdgeRing来电流光
-Sponsor: Axs
-
 Package: com.Axs.eneko
 Version: 1.5.1
 Architecture: iphoneos-arm64
@@ -3342,24 +3305,6 @@ Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardPort
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
 
-Package: com.Axs.keyboardport
-Version: 1.1.2
-Architecture: iphoneos-arm64
-Maintainer: zqbb
-Installed-Size: 940
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.Axs.keyboardport_1.1.2_iphoneos-arm64.deb
-Size: 250872
-MD5sum: 309f978b2f339ea234737bece79b05d1
-SHA1: ab2711e1e9bf687ec25a57dd99e6b2ce5081b9b1
-SHA256: c66254bc58c933c5581a9d40e3f2465892632c9b40fae8e1924506d303020ace
-Section: Tweaks
-Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
-Author: zqbb
-Icon: https://axs66.github.io/pro/icon/keyboardtools.png
-Name: KeyboardPort
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
-
 Package: com.Axs.keyboards
 Version: 3.0
 Architecture: iphoneos-arm64
@@ -4188,29 +4133,6 @@ Author: Tune
 Icon: https://axs66.github.io/pro/icon/notificationfilter.png
 Name: Notification Filter消息过滤
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/notificationfilter/js.json
-
-Package: com.Axs.notifycustom
-Version: 1.8.7
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 2546
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.Axs.notifycustom_1.8.7_iphoneos-arm64.deb
-Size: 839240
-MD5sum: 356ce7b1258e6040e045cc4ad3bb9747
-SHA1: 1ef0f4f2a8b1409c8b1946909ae511157fa5816e
-SHA256: 23564dc13fe105a85415fff04faae2cea00a06c46546abc3231525023c95f7bd
-Section: Tweaks
-Description: 为每个 App 自定义通知铃声与提醒规则
- 支持为不同 App 分别选择铃声，提供短音频导入与试听。
- 可按时段、星期、关键词及通知标题名单组合条件，选择仅静音或拦截新通知。
- 支持按会话或整个 App 控制响铃间隔，限频期间保留通知，并提供临时静音或拦截。
- 提供实验性绕过静音开关、本地规则试跑、关于页面与脱敏诊断报告。
-Author: Erik
-Depiction: https://axs66.github.io/pro
-Icon: file:///var/jb/Library/PreferenceBundles/AppTonePrefs.bundle/Icon@2x.png
-Name: NotifyCustom 通知定制
-Sponsor: Axs
 
 Package: com.Axs.nowaveform
 Version: 1.0.2
@@ -5116,7 +5038,7 @@ Section: Tweaks
 Description: Small Notification Banners. Support iOS15+
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
-Name: SmallBanners 小通知横�
+Name: SmallBanners 小通知横
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.smallboards
@@ -5408,7 +5330,7 @@ MD5sum: 53b9d62dee2c999f79db02ff9a2c1d66
 SHA1: 6881a83780a6282812e8085860d16fcde629157d
 SHA256: 08e0c039ced8657262248bdb8c98bd50ff069c524f8ee1aed708b6112ae9bd65
 Section: 系统增强
-Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安�
+Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安
 Author: uz.ra
 Icon: https://axs66.github.io/pro/icon/steppy.png
 Name: Steppy 步数修改器
@@ -11730,7 +11652,7 @@ SHA256: d708197b7be865348fdc979b4e1366f22a58c58bdeb592b165caee3f9dbe28d0
 Section: Tweaks
 Description: 这是一款轻量级系统清理工具。
  1. 清除缓存、日志、临时文件和软件包残留，进行管理
- 2. 调整与启动守护进程，查找大文件和孤立的软件�
+ 2. 调整与启动守护进程，查找大文件和孤立的软件
  3. 可以按预定时间自动清洁。
 Author: xsxs18
 Icon: https://axs66.github.io/pro/icon/voidy.png
