@@ -805,6 +805,24 @@ Icon: https://axs66.github.io/pro/icon/anuisance.png
 Name: Anuisance
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
+Package: com.Axs.appicondance
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.Axs.appicondance_1.0-1_iphoneos-arm64.deb
+Size: 63588
+MD5sum: 3bfb42929a0eea3f81a01978bfcae106
+SHA1: f1561a460b21d8343e9f42001ecb0a68700d9862
+SHA256: 7dc2a0a2a48302bfa18d4b6eb51391f1f203db6d9a400a1e09d2da7499bdbe1e
+Section: Tweaks
+Description: 无设置项，安装生效，摇晃手机触发效果，再摇晃一次恢复原样。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+Name: 桌面图标跳舞
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/appicondance/js.json
+
 Package: com.Axs.applock
 Version: 1.0.23
 Architecture: iphoneos-arm64
@@ -2403,6 +2421,25 @@ Author: Nebbs + Max Bridgland
 Name: Edge2跑马灯
 Sponsor: Axs
 
+Package: com.Axs.edgering
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 1846
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.Axs.edgering_1.1.1_iphoneos-arm64.deb
+Size: 521240
+MD5sum: 97b4300fba72118f22142e8667d36b28
+SHA1: 9761d6ceea200fba6d4bbb3fd46000e6732956d0
+SHA256: 292c959dfaebf7dc7978141da4cf2cd69cf4e2c8131acce94b5556e06f42c32e
+Section: Tweaks
+Description: 来电边缘灯效，支持多种动画与联系人专属效果。支持跑马、呼吸、扩散、双向流光和彩虹动画，可自定义颜色与参数、配置联系人专属效果，并提供实时预览和中英文界面
+Author: Erik
+Depiction: https://axs66.github.io/pro
+Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
+Name: EdgeRing来电流光
+Sponsor: Axs
+
 Package: com.Axs.eneko
 Version: 1.5.1
 Architecture: iphoneos-arm64
@@ -3305,6 +3342,24 @@ Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardPort
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
 
+Package: com.Axs.keyboardport
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 940
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.Axs.keyboardport_1.1.2_iphoneos-arm64.deb
+Size: 250872
+MD5sum: 309f978b2f339ea234737bece79b05d1
+SHA1: ab2711e1e9bf687ec25a57dd99e6b2ce5081b9b1
+SHA256: c66254bc58c933c5581a9d40e3f2465892632c9b40fae8e1924506d303020ace
+Section: Tweaks
+Description: 独立下载可编辑雾凇词表，再与本机系统基础词库离线合并
+Author: zqbb
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+Name: KeyboardPort
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardport/js.json
+
 Package: com.Axs.keyboards
 Version: 3.0
 Architecture: iphoneos-arm64
@@ -4133,6 +4188,29 @@ Author: Tune
 Icon: https://axs66.github.io/pro/icon/notificationfilter.png
 Name: Notification Filter消息过滤
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/notificationfilter/js.json
+
+Package: com.Axs.notifycustom
+Version: 1.8.7
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 2546
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.Axs.notifycustom_1.8.7_iphoneos-arm64.deb
+Size: 839240
+MD5sum: 356ce7b1258e6040e045cc4ad3bb9747
+SHA1: 1ef0f4f2a8b1409c8b1946909ae511157fa5816e
+SHA256: 23564dc13fe105a85415fff04faae2cea00a06c46546abc3231525023c95f7bd
+Section: Tweaks
+Description: 为每个 App 自定义通知铃声与提醒规则
+ 支持为不同 App 分别选择铃声，提供短音频导入与试听。
+ 可按时段、星期、关键词及通知标题名单组合条件，选择仅静音或拦截新通知。
+ 支持按会话或整个 App 控制响铃间隔，限频期间保留通知，并提供临时静音或拦截。
+ 提供实验性绕过静音开关、本地规则试跑、关于页面与脱敏诊断报告。
+Author: Erik
+Depiction: https://axs66.github.io/pro
+Icon: file:///var/jb/Library/PreferenceBundles/AppTonePrefs.bundle/Icon@2x.png
+Name: NotifyCustom 通知定制
+Sponsor: Axs
 
 Package: com.Axs.nowaveform
 Version: 1.0.2
@@ -5038,7 +5116,7 @@ Section: Tweaks
 Description: Small Notification Banners. Support iOS15+
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
-Name: SmallBanners 小通知横
+Name: SmallBanners 小通知横�
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.smallboards
@@ -5330,7 +5408,7 @@ MD5sum: 53b9d62dee2c999f79db02ff9a2c1d66
 SHA1: 6881a83780a6282812e8085860d16fcde629157d
 SHA256: 08e0c039ced8657262248bdb8c98bd50ff069c524f8ee1aed708b6112ae9bd65
 Section: 系统增强
-Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安
+Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安�
 Author: uz.ra
 Icon: https://axs66.github.io/pro/icon/steppy.png
 Name: Steppy 步数修改器
@@ -7591,29 +7669,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-64
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 948
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: ./debs/com.axs.bigtime_5.2.0-64_iphoneos-arm64.deb
-Size: 132124
-MD5sum: 2806390c270d2651742d20b5b896f571
-SHA1: 01d49e31d48ab586c5459155261a30eb2e70cead
-SHA256: 0cbcac9616b81887aa2166536afe92313340f22903d450678ca2580a7f7c055f
-Section: Axs-Tweaks
-Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
- * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
- * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
- * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
- * 4.支持浅色/深色染色强度与深浅模式覆盖;
- * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/bigtime.png
-Name: BigTime
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
-
-Package: com.axs.bigtime
-Version: 5.2.0-64
 Architecture: iphoneos-arm64e
 Maintainer: Axs
 Installed-Size: 948
@@ -7636,16 +7691,16 @@ Name: BigTime
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
-Version: 5.2.0-66
-Architecture: iphoneos-arm64e
-Maintainer: Axs <qiaozhani000@163.com>
+Version: 5.2.0-64
+Architecture: iphoneos-arm64
+Maintainer: Axs
 Installed-Size: 948
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: ./debs/com.axs.bigtime_5.2.0-66_iphoneos-arm64e.deb
-Size: 132258
-MD5sum: f95b9b468b748b93419ab704794e61bf
-SHA1: 9e357df13f9b6bd9fd47c9483b4f94512b71ea9a
-SHA256: 7f4dc06d3453f425f414a10cba1a57bc46edec1f98276a4c2d0a95361eae0d14
+Filename: ./debs/com.axs.bigtime_5.2.0-64_iphoneos-arm64.deb
+Size: 132124
+MD5sum: 2806390c270d2651742d20b5b896f571
+SHA1: 01d49e31d48ab586c5459155261a30eb2e70cead
+SHA256: 0cbcac9616b81887aa2166536afe92313340f22903d450678ca2580a7f7c055f
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -7653,7 +7708,7 @@ Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字
  * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
  * 4.支持浅色/深色染色强度与深浅模式覆盖;
  * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs <qiaozhani000@163.com>
+Author: Axs
 Icon: https://axs66.github.io/pro/icon/bigtime.png
 Name: BigTime
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
@@ -7669,6 +7724,29 @@ Size: 133724
 MD5sum: df6f10dcd4499a175af612fbde928c8e
 SHA1: 35039e208a6e9e11279b41a677ce526ad684dcd2
 SHA256: c240a8e0f4ae5b167f5ddc77bcf930db638686c4f664391e2e773348f9c4347f
+Section: Axs-Tweaks
+Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
+Name: BigTime
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+
+Package: com.axs.bigtime
+Version: 5.2.0-66
+Architecture: iphoneos-arm64e
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 948
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
+Filename: ./debs/com.axs.bigtime_5.2.0-66_iphoneos-arm64e.deb
+Size: 132258
+MD5sum: f95b9b468b748b93419ab704794e61bf
+SHA1: 9e357df13f9b6bd9fd47c9483b4f94512b71ea9a
+SHA256: 7f4dc06d3453f425f414a10cba1a57bc46edec1f98276a4c2d0a95361eae0d14
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -7729,16 +7807,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-72
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1052
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
 Conflicts: com.axs.screenlocktime
-Filename: ./debs/com.axs.bigtime_5.2.0-72_iphoneos-arm64.deb
-Size: 158208
-MD5sum: 10b77800190c0fe8d2fe0b6a887137d8
-SHA1: e7e1e37f6f1470fa0d0c973df742f0670a4cefc6
-SHA256: d9bd2ed96ee169bf16db03b945dcbc1da6162de9954e18a8611b655d64b8e0aa
+Filename: ./debs/com.axs.bigtime_5.2.0-72_iphoneos-arm64e.deb
+Size: 157222
+MD5sum: 82450e9ec047a47d8e2bb8f881f0b943
+SHA1: 7f8fdd68852786d260e007476fae13c98dd1446c
+SHA256: 3e2b3a0eac0b68330c3162576f80653760b716e3ddefd5f52a7d81ef0331e2c8
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -7753,16 +7831,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-72
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1052
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
 Conflicts: com.axs.screenlocktime
-Filename: ./debs/com.axs.bigtime_5.2.0-72_iphoneos-arm64e.deb
-Size: 157222
-MD5sum: 82450e9ec047a47d8e2bb8f881f0b943
-SHA1: 7f8fdd68852786d260e007476fae13c98dd1446c
-SHA256: 3e2b3a0eac0b68330c3162576f80653760b716e3ddefd5f52a7d81ef0331e2c8
+Filename: ./debs/com.axs.bigtime_5.2.0-72_iphoneos-arm64.deb
+Size: 158208
+MD5sum: 10b77800190c0fe8d2fe0b6a887137d8
+SHA1: e7e1e37f6f1470fa0d0c973df742f0670a4cefc6
+SHA256: d9bd2ed96ee169bf16db03b945dcbc1da6162de9954e18a8611b655d64b8e0aa
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -7825,30 +7903,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-81
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1032
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Conflicts: com.axs.screenlocktime
-Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm64.deb
-Size: 145266
-MD5sum: 2e801d6673ae817e40a7df129d4bcb91
-SHA1: 77bb66b460ab2e41ff52a43f1aa9f9afaa967fba
-SHA256: bebe2e20ec4312ec3aa43fcb9cc4e1a50c376bc5aaab15bf8db3b41e40b7d688
-Section: Axs-Tweaks
-Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
- * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
- * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
- * 3.支持玻璃边缘、模糊、厚度和折射调节;
- * 4.支持浅色/深色染色强度与深浅模式覆盖;
- * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/bigtime.png
-Name: BigTime
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
-
-Package: com.axs.bigtime
-Version: 5.2.0-81
 Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1032
@@ -7883,6 +7937,30 @@ Size: 145016
 MD5sum: 468272e7c218a941eb44c520a4c373f5
 SHA1: 48e5d662fbcd9b09cb365b69d98a799b21d9a9dc
 SHA256: 74e2d16047a341d9ab560c99bde5dec43c6e6c8f526ef6efca1ac5572c596531
+Section: Axs-Tweaks
+Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度和折射调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
+Name: BigTime
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+
+Package: com.axs.bigtime
+Version: 5.2.0-81
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.axs.screenlocktime
+Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm64.deb
+Size: 145266
+MD5sum: 2e801d6673ae817e40a7df129d4bcb91
+SHA1: 77bb66b460ab2e41ff52a43f1aa9f9afaa967fba
+SHA256: bebe2e20ec4312ec3aa43fcb9cc4e1a50c376bc5aaab15bf8db3b41e40b7d688
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -8974,15 +9052,15 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-15
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 712
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-15_iphoneos-arm64.deb
-Size: 97540
-MD5sum: 93d58b0ab948f349760ffbe3e22ca421
-SHA1: 1a8c860b33432ae142f72830e7c23bdcc238c076
-SHA256: 04a4891419a81bc4ed4b5dd169d16c48ac464fb5dcc995e5105c966cfae50aee
+Filename: ./debs/com.axs.ipslog_5.2.0-15_iphoneos-arm64e.deb
+Size: 97376
+MD5sum: df0cf69e233a092ec529cd503fffd0dc
+SHA1: a81aa84c9b20abb62b7925084f0de8e8f639e4be
+SHA256: c7ccef1c3b09757e6cb552936bfc1f7d50007d337a6f516a99bd6be12adad77d
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
@@ -8995,15 +9073,15 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-15
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 712
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-15_iphoneos-arm64e.deb
-Size: 97376
-MD5sum: df0cf69e233a092ec529cd503fffd0dc
-SHA1: a81aa84c9b20abb62b7925084f0de8e8f639e4be
-SHA256: c7ccef1c3b09757e6cb552936bfc1f7d50007d337a6f516a99bd6be12adad77d
+Filename: ./debs/com.axs.ipslog_5.2.0-15_iphoneos-arm64.deb
+Size: 97540
+MD5sum: 93d58b0ab948f349760ffbe3e22ca421
+SHA1: 1a8c860b33432ae142f72830e7c23bdcc238c076
+SHA256: 04a4891419a81bc4ed4b5dd169d16c48ac464fb5dcc995e5105c966cfae50aee
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
@@ -9058,27 +9136,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-27
-Architecture: iphoneos-arm64e
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 480
-Depends: preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-27_iphoneos-arm64e.deb
-Size: 80566
-MD5sum: f16a422f49817a43f1b2037a125aff19
-SHA1: b44c6ddaa07a03c387d9aba1590988b4fcb6e32e
-SHA256: 8cb7f79fdf9ad3d8c934d4de134ee4e84ab02ccf6f8ca1bec0bd27bdf8b95df6
-Section: Axs-Tweaks
-Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
- * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
- * 解析异常类型 / 异常码 / 触发线程 / 崩溃堆栈 / 二进制映像
- * 支持查看完整原文、复制任意字段、分享导出、删除单条与清空
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/ips.png
-Name: IPSLog
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
-
-Package: com.axs.ipslog
-Version: 5.2.0-27
 Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 480
@@ -9099,16 +9156,16 @@ Name: IPSLog
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
-Version: 5.2.0-30
-Architecture: iphoneos-arm64
+Version: 5.2.0-27
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 496
+Installed-Size: 480
 Depends: preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-30_iphoneos-arm64.deb
-Size: 85156
-MD5sum: e7b9d46820e1405e0462c9f6d8666f7f
-SHA1: 47b508302393fa008b8f8f3471c7dd52e41b5ad0
-SHA256: 6a796508f5c122e5929013cf3bef99760ab828415759c56748560f05a20f5b91
+Filename: ./debs/com.axs.ipslog_5.2.0-27_iphoneos-arm64e.deb
+Size: 80566
+MD5sum: f16a422f49817a43f1b2037a125aff19
+SHA1: b44c6ddaa07a03c387d9aba1590988b4fcb6e32e
+SHA256: 8cb7f79fdf9ad3d8c934d4de134ee4e84ab02ccf6f8ca1bec0bd27bdf8b95df6
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
@@ -9141,16 +9198,16 @@ Name: IPSLog
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
-Version: 5.2.0-31
+Version: 5.2.0-30
 Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 512
+Installed-Size: 496
 Depends: preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-31_iphoneos-arm64.deb
-Size: 87630
-MD5sum: fba662bc47c8159b3fbe82076e7f3d73
-SHA1: 2f77e56fb8f4804ef64d9efd141ff0e71e49977d
-SHA256: 0d899012456e9acc3542ec4385a9e0a956e1beaea7153f74aafe080be57542a3
+Filename: ./debs/com.axs.ipslog_5.2.0-30_iphoneos-arm64.deb
+Size: 85156
+MD5sum: e7b9d46820e1405e0462c9f6d8666f7f
+SHA1: 47b508302393fa008b8f8f3471c7dd52e41b5ad0
+SHA256: 6a796508f5c122e5929013cf3bef99760ab828415759c56748560f05a20f5b91
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
@@ -9172,6 +9229,27 @@ Size: 87864
 MD5sum: 127031f60618f90c275312aad0899841
 SHA1: 80a1684c6c34a57438d39a03a62b3b1558be6836
 SHA256: 3ce1c25f9a5dcb8eb3e3b2d5ede15a5af641638f8871b053018c7d504000aa18
+Section: Axs-Tweaks
+Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
+ * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
+ * 解析异常类型 / 异常码 / 触发线程 / 崩溃堆栈 / 二进制映像
+ * 支持查看完整原文、复制任意字段、分享导出、删除单条与清空
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/ips.png
+Name: IPSLog
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
+
+Package: com.axs.ipslog
+Version: 5.2.0-31
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 512
+Depends: preferenceloader
+Filename: ./debs/com.axs.ipslog_5.2.0-31_iphoneos-arm64.deb
+Size: 87630
+MD5sum: fba662bc47c8159b3fbe82076e7f3d73
+SHA1: 2f77e56fb8f4804ef64d9efd141ff0e71e49977d
+SHA256: 0d899012456e9acc3542ec4385a9e0a956e1beaea7153f74aafe080be57542a3
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索、可筛选分类、可一键清空日志
@@ -10754,42 +10832,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.jso
 
 Package: com.axs.snapper4
 Version: 5.2.0-26
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhini000@163.com>
-Installed-Size: 1440
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
-Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-26_iphoneos-arm64.deb
-Size: 312004
-MD5sum: 10d2a6c0a46e5f1b7c3676b0179afa56
-SHA1: 33b30f3c610537479a7f471de3815ee78ec4aa63
-SHA256: a4a5b7048767182c6fd15e2cb8cd42bb819f2c3b9de2b4eb11fbef24e3021809
-Section: Axs-Tweaks
-Description: 这是一款截图工具。
- * 一、基本设置
- * 1、移动标记：开启后标注内容可拖动调整位置；
- * 2、功能开关与排序：设置面板内可开关并拖拽排序全部功能。
- * 二、触发方式
- * 1、音量增+电源键=：可选系统截图或插件截图；
- * 2、长按音量减→插件截图：开启后长按音量减约 0.2 秒调出冻结模式。
- * 三、截图设置
- * 1、截图仅复制：截图后仅复制到剪贴板；
- * 2、长截图方式：滚动拼接 / 一镜到底，智能帧匹配自动拼接；
- * 四、AI 服务（识别与翻译）
- * 1、Sileo：Sileo 描述页长按翻译纯文本，翻译方式可选百度翻译或 AI 翻译；
- * 2、AI 互译与问答：中英文互译与中文问答，支持自定义提示词与 AI 对话模式，半屏浮层展示；
- * 3、文字识别 (OCR)：模型识别截图文字，半屏浮层展示、涂抹选择、一键复制；
- * 4、百度翻译：自动检测语言双向翻译（中文↔外语），支持图片翻译 / 文本翻译双通道。
- * 五、扩展功能
- * 1、截图标记：颜色/箭头/自由画线/文字/矩形/圆形/高亮/马赛克/撤回/删除/保存/复制；
- * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
-Author: Axs <qiaozhini000@163.com>
-Icon: https://axs66.github.io/pro/icon/snapper.png
-Name: Snapper 4
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
-
-Package: com.axs.snapper4
-Version: 5.2.0-26
 Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1440
@@ -10825,17 +10867,17 @@ Name: Snapper 4
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
-Version: 5.2.0-32
-Architecture: iphoneos-arm64e
+Version: 5.2.0-26
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhini000@163.com>
-Installed-Size: 1428
+Installed-Size: 1440
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-32_iphoneos-arm64e.deb
-Size: 299548
-MD5sum: 736d38d336b0c401547ee92c0f4bf89f
-SHA1: 9c01ab90623138decefc218850615e916c3d26a3
-SHA256: 0cf481d23a8146fa08a7672b971581ba6517b765df050cd3f936e8ef3b6b299c
+Filename: ./debs/com.axs.snapper4_5.2.0-26_iphoneos-arm64.deb
+Size: 312004
+MD5sum: 10d2a6c0a46e5f1b7c3676b0179afa56
+SHA1: 33b30f3c610537479a7f471de3815ee78ec4aa63
+SHA256: a4a5b7048767182c6fd15e2cb8cd42bb819f2c3b9de2b4eb11fbef24e3021809
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -10897,17 +10939,17 @@ Name: Snapper 4
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
-Version: 5.2.0-40
-Architecture: iphoneos-arm64
+Version: 5.2.0-32
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhini000@163.com>
-Installed-Size: 1476
-Depends: mobilesubstrate, preferenceloader
+Installed-Size: 1428
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64.deb
-Size: 302884
-MD5sum: c7340d605b27ffaf08685183a7c07b80
-SHA1: 600ede7dfa2c9d98ce76b49dc6612fae632bba9c
-SHA256: 5acf6fc623b7d17e387b4cd18de408c064678080509ba97290120c9fbac3490e
+Filename: ./debs/com.axs.snapper4_5.2.0-32_iphoneos-arm64e.deb
+Size: 299548
+MD5sum: 736d38d336b0c401547ee92c0f4bf89f
+SHA1: 9c01ab90623138decefc218850615e916c3d26a3
+SHA256: 0cf481d23a8146fa08a7672b971581ba6517b765df050cd3f936e8ef3b6b299c
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -10944,6 +10986,42 @@ Size: 303932
 MD5sum: c70a687c24c4b17c4135b5ee3c739776
 SHA1: 365f85395c21ea418f5b4ba2b997eeaf0af88086
 SHA256: 8925f453ba4b886ebb4746c53c1f2e257fa4a440b9e7f3402e413d1b46510293
+Section: Axs-Tweaks
+Description: 这是一款截图工具。
+ * 一、基本设置
+ * 1、移动标记：开启后标注内容可拖动调整位置；
+ * 2、功能开关与排序：设置面板内可开关并拖拽排序全部功能。
+ * 二、触发方式
+ * 1、音量增+电源键=：可选系统截图或插件截图；
+ * 2、长按音量减→插件截图：开启后长按音量减约 0.2 秒调出冻结模式。
+ * 三、截图设置
+ * 1、截图仅复制：截图后仅复制到剪贴板；
+ * 2、长截图方式：滚动拼接 / 一镜到底，智能帧匹配自动拼接；
+ * 四、AI 服务（识别与翻译）
+ * 1、Sileo：Sileo 描述页长按翻译纯文本，翻译方式可选百度翻译或 AI 翻译；
+ * 2、AI 互译与问答：中英文互译与中文问答，支持自定义提示词与 AI 对话模式，半屏浮层展示；
+ * 3、文字识别 (OCR)：模型识别截图文字，半屏浮层展示、涂抹选择、一键复制；
+ * 4、百度翻译：自动检测语言双向翻译（中文↔外语），支持图片翻译 / 文本翻译双通道。
+ * 五、扩展功能
+ * 1、截图标记：颜色/箭头/自由画线/文字/矩形/圆形/高亮/马赛克/撤回/删除/保存/复制；
+ * 2、URL 触发：支持手势插件通过 prefs:root=snapper4_freeze（冻结）/ prefs:root=snapper4_long（长截图）系统深链触发。
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Name: Snapper 4
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+
+Package: com.axs.snapper4
+Version: 5.2.0-40
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1476
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
+Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64.deb
+Size: 302884
+MD5sum: c7340d605b27ffaf08685183a7c07b80
+SHA1: 600ede7dfa2c9d98ce76b49dc6612fae632bba9c
+SHA256: 5acf6fc623b7d17e387b4cd18de408c064678080509ba97290120c9fbac3490e
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -11042,16 +11120,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-45
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1620
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-45_iphoneos-arm64.deb
-Size: 382046
-MD5sum: f06eb5eab52aee1819bd3e67441f0149
-SHA1: 70268ed5a52291705b14a924ef14957911df0ba5
-SHA256: d7354b18e8ae0868bb7f7612510ce8521c6664010435a1842158d63cb0c296b6
+Filename: ./debs/com.axs.snapper4_5.2.0-45_iphoneos-arm64e.deb
+Size: 381460
+MD5sum: 5881ffe59070b5a084cae8b8a60a75f1
+SHA1: 71d46b684da56e16884d3155f5effd6b2a754922
+SHA256: 6a7baa466654e2ecb4c027198bd73ce40f7d697377baae5deabb138e8c1c49dd
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -11078,16 +11156,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-45
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1620
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-45_iphoneos-arm64e.deb
-Size: 381460
-MD5sum: 5881ffe59070b5a084cae8b8a60a75f1
-SHA1: 71d46b684da56e16884d3155f5effd6b2a754922
-SHA256: 6a7baa466654e2ecb4c027198bd73ce40f7d697377baae5deabb138e8c1c49dd
+Filename: ./debs/com.axs.snapper4_5.2.0-45_iphoneos-arm64.deb
+Size: 382046
+MD5sum: f06eb5eab52aee1819bd3e67441f0149
+SHA1: 70268ed5a52291705b14a924ef14957911df0ba5
+SHA256: d7354b18e8ae0868bb7f7612510ce8521c6664010435a1842158d63cb0c296b6
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -11559,16 +11637,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-88
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 728
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
-Filename: ./debs/com.axs.tweakshub_5.2.0-88_iphoneos-arm64e.deb
-Size: 68682
-MD5sum: 451e3da291a234cb3cb96a3f693c2294
-SHA1: 6d5245640913b441f56b631ebed43ae5e9e94f36
-SHA256: 4d4a84f4ce6480f768d3106aacdac1ae43235ecf51089e9b81a4bff894814cc2
+Filename: ./debs/com.axs.tweakshub_5.2.0-88_iphoneos-arm64.deb
+Size: 68756
+MD5sum: 62d412e63ad0014bfabbee2a527749a2
+SHA1: e449a8a9e6ceb985b80c180dda0e0ad81d05eae5
+SHA256: 682c0de9641abc4e856d2ab886b4f73bd63adff47679619e212f3261faeeb65b
 Section: Axs-Tweaks
 Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
  * 设置首页同组并排两个入口：越狱插件 + 应用软件
@@ -11586,16 +11664,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-88
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 728
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.nightwind.onesettings, com.creaturecoding.shuffle, com.sop.settingsrevamp, com.hk.settingsrevamp, com.dao.settingsrevamp, byg.iosios.net.settingsrevamp
-Filename: ./debs/com.axs.tweakshub_5.2.0-88_iphoneos-arm64.deb
-Size: 68756
-MD5sum: 62d412e63ad0014bfabbee2a527749a2
-SHA1: e449a8a9e6ceb985b80c180dda0e0ad81d05eae5
-SHA256: 682c0de9641abc4e856d2ab886b4f73bd63adff47679619e212f3261faeeb65b
+Filename: ./debs/com.axs.tweakshub_5.2.0-88_iphoneos-arm64e.deb
+Size: 68682
+MD5sum: 451e3da291a234cb3cb96a3f693c2294
+SHA1: 6d5245640913b441f56b631ebed43ae5e9e94f36
+SHA256: 4d4a84f4ce6480f768d3106aacdac1ae43235ecf51089e9b81a4bff894814cc2
 Section: Axs-Tweaks
 Description: 集中收纳统一管理越狱插件与第三方 App 设置，支持插件自定义名称和图标。
  * 设置首页同组并排两个入口：越狱插件 + 应用软件
@@ -11652,7 +11730,7 @@ SHA256: d708197b7be865348fdc979b4e1366f22a58c58bdeb592b165caee3f9dbe28d0
 Section: Tweaks
 Description: 这是一款轻量级系统清理工具。
  1. 清除缓存、日志、临时文件和软件包残留，进行管理
- 2. 调整与启动守护进程，查找大文件和孤立的软件
+ 2. 调整与启动守护进程，查找大文件和孤立的软件�
  3. 可以按预定时间自动清洁。
 Author: xsxs18
 Icon: https://axs66.github.io/pro/icon/voidy.png
@@ -12669,23 +12747,6 @@ Sponsor: thebigboss.org
 
 Package: com.iosdump.shellx
 Version: 5.2.0
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 7596
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_5.2.0_iphoneos-arm64e.deb
-Size: 3501128
-MD5sum: 2a545b712b43206148383aff4b526ad7
-SHA1: d0bf0472845551d202e9733f809fae070e4b8f29
-SHA256: f380d69c7becf60d817be4c46040904fe44e0f82fa6a48637804664d7717f11e
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 5.2.0
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 7628
@@ -12702,19 +12763,19 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 9.9.9
-Architecture: iphoneos-arm64
+Version: 5.2.0
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 14062
+Installed-Size: 7596
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_9.9.9_iphoneos-arm64.deb
-Size: 2364192
-MD5sum: 6825a8342f2ff86a74bbc994df9278a5
-SHA1: 65818ceb81e3e817a8b805ce26192ccfcde93623
-SHA256: 2f4fb9781f51c33a458ab7b3079f008f6ebfb508b8525dda96e0a78e5520e9f4
+Filename: ./debs/com.iosdump.shellx_5.2.0_iphoneos-arm64e.deb
+Size: 3501128
+MD5sum: 2a545b712b43206148383aff4b526ad7
+SHA1: d0bf0472845551d202e9733f809fae070e4b8f29
+SHA256: f380d69c7becf60d817be4c46040904fe44e0f82fa6a48637804664d7717f11e
 Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
 Name: SHELLX
 
@@ -12730,6 +12791,23 @@ Size: 2360952
 MD5sum: 5a721be7eee74bc797cac24367176a34
 SHA1: db3524abaeae2a35fcd184779dfb44dd93751529
 SHA256: 70e64c9184196f03f8112599fa3cf3aade0c528c95a8d9e31490e383cde8c29c
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 14062
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_9.9.9_iphoneos-arm64.deb
+Size: 2364192
+MD5sum: 6825a8342f2ff86a74bbc994df9278a5
+SHA1: 65818ceb81e3e817a8b805ce26192ccfcde93623
+SHA256: 2f4fb9781f51c33a458ab7b3079f008f6ebfb508b8525dda96e0a78e5520e9f4
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
