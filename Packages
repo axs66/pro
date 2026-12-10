@@ -5038,7 +5038,7 @@ Section: Tweaks
 Description: Small Notification Banners. Support iOS15+
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
-Name: SmallBanners 小通知横�
+Name: SmallBanners 小通知横
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.smallboards
@@ -5330,7 +5330,7 @@ MD5sum: 53b9d62dee2c999f79db02ff9a2c1d66
 SHA1: 6881a83780a6282812e8085860d16fcde629157d
 SHA256: 08e0c039ced8657262248bdb8c98bd50ff069c524f8ee1aed708b6112ae9bd65
 Section: 系统增强
-Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安�
+Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安
 Author: uz.ra
 Icon: https://axs66.github.io/pro/icon/steppy.png
 Name: Steppy 步数修改器
@@ -11652,7 +11652,7 @@ SHA256: d708197b7be865348fdc979b4e1366f22a58c58bdeb592b165caee3f9dbe28d0
 Section: Tweaks
 Description: 这是一款轻量级系统清理工具。
  1. 清除缓存、日志、临时文件和软件包残留，进行管理
- 2. 调整与启动守护进程，查找大文件和孤立的软件�
+ 2. 调整与启动守护进程，查找大文件和孤立的软件
  3. 可以按预定时间自动清洁。
 Author: xsxs18
 Icon: https://axs66.github.io/pro/icon/voidy.png
@@ -13633,22 +13633,6 @@ Section: Tweaks
 Description: cool
 Author: wkk
 Name: CopylogX
-
-Package: com.wkk.kunicondance
-Version: 1.0-1
-Architecture: iphoneos-arm64
-Maintainer: wkk
-Installed-Size: 352
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64.deb
-Size: 63504
-MD5sum: 91dc4542ff08d72c96ef17d676ad80d6
-SHA1: d1c7b9b664fe5eae270403c035bfc8f6277d1374
-SHA256: 4a91b9e90942330ff62ee369905bf899240b1dce22d2214bdd143ed0c8f18450
-Section: Tweaks
-Description: 爱坤跳舞。触发方式：摇晃一下手机。
-Author: wkk
-Name: KunIconDance
 
 Package: com.wkk.lyricislandx
 Version: 1.0-4
