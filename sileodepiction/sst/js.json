@@ -84,13 +84,24 @@
             "views": [
                {
                     "class": "DepictionSubheaderView",
+                    "title": "5.2.0-34",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.禁用左上角返回；<br>2.新增禁用拍照声音；<br>3.退出APP返回灵动岛；<br>4.隐藏锁屏控制中心横条.",
+                    "useRawFormat": true
+                },
+               {
+                    "class": "DepictionSubheaderView",
                     "title": "5.2.0-32",
                     "useBoldText": true,
                     "useBottomMargin": false
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "1.新增后台清理功能；<br>2.新增打开文件夹中的App后自动关闭文件夹",
+                    "markdown": "1.新增后台清理功能；<br>2.新增打开文件夹中的App后自动关闭文件夹.",
                     "useRawFormat": true
                 },
                {
