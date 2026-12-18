@@ -22,7 +22,7 @@
                 },      
                {
                     "class": "DepictionMarkdownView",
-                    "markdown": "高端摄隐 - 后台/锁屏静默录像插件。<br>1.支持音量键开始/停止录像（触发方式、时长可自定义）<br>2.支持录像中切换前后摄像头<br>3.内置多场景振动反馈，可保存到系统相册或指定文件夹<br>4.支持系统url深链接：<br>4.1总开关：prefs:root=camera_toggle<br>4.2拍照：prefs:root=camera_photo<br>4.3录像：prefs:root=camera_video<br>4.4切摄像头：prefs:root=camera_switch。",
+                    "markdown": "高端摄隐 - 后台/锁屏静默录像插件。<br>1.支持音量键开始/停止录像（触发方式、时长可自定义）<br>2.支持录像中切换前后摄像头<br>3.支持录像指示点自定义X和Y坐标<br>4.内置多场景振动反馈，可保存到系统相册或指定文件夹<br>5.支持系统url深链接：<br>总开关：prefs:root=camera_toggle<br>拍照：prefs:root=camera_photo<br>录像：prefs:root=camera_video<br>切摄像头：prefs:root=camera_switch。",
                     "useRawFormat": true
                 },      
                {
@@ -82,6 +82,17 @@
             "class": "DepictionStackView",
             "tabname": "更新日志",
             "views": [
+               {
+                    "class": "DepictionSubheaderView",
+                    "title": "5.2.0-28",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.新增支持范围ios15.0~17.3.1；<br>2.修复桌面停止录像后TendiesX动态壁纸卡住的bug.",
+                    "useRawFormat": true
+                },
                {
                     "class": "DepictionSubheaderView",
                     "title": "5.2.0-27",
