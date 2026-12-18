@@ -84,6 +84,17 @@
             "views": [
                {
                     "class": "DepictionSubheaderView",
+                    "title": "5.2.0-21",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1.新增录像指示点的X和Y坐标自定义；<br>2.修复隐藏Filza目录不稳定的bug.",
+                    "useRawFormat": true
+                },
+                {
+                    "class": "DepictionSubheaderView",
                     "title": "5.2.0-16",
                     "useBoldText": true,
                     "useBottomMargin": false
