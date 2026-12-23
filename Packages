@@ -3879,25 +3879,6 @@ Icon: https://axs66.github.io/pro/icon/memorystatus.png
 Name: Hello Memory Status
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/memorystatus/js.json
 
-Package: com.Axs.merrychristmas
-Version: 0.3.0
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 280
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.Axs.merrychristmas_0.3.0_iphoneos-arm64.deb
-Size: 89020
-MD5sum: a8ec24efd6ef404bc9664c3c2f7d7ab3
-SHA1: 2eb96fe19ea18cdc02529336cea57cb19b721df2
-SHA256: 0beb95e21f76903f64ee4f73a9c570b29283bc51220a8a94a4bf9db03b05a2b7
-Section: Tweaks
-Description: 主屏圣诞树
- * 主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
- * 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
-Author: Tsangbaby
-Icon: https://axs66.github.io/pro/icon/merrychristmas.png
-Name: MerryChristmas
-
 Package: com.Axs.mikotohelper
 Version: 1.3.6-10
 Architecture: iphoneos-arm64
