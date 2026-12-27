@@ -6,15 +6,15 @@ Codename: axs
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
 Description: 自用插件分享, 有问题请卸载！
-Date: Fri, 25 Dec 2026 18:02:22 +0800
+Date: Sun, 27 Dec 2026 21:12:09 +0800
 NotAutomatic: No
 
 MD5Sum:
- a1921201b4441808b10eab5914bc681c 698 Packages
- 9afcfc4d1d432c5c6472e15fc7a774f3 534 Packages.gz
+ e7bb76a708e17fad6221f95bbde4a4b7 2536 Packages
+ 154d1f2f361dc263bd873e87a12cc064 1233 Packages.gz
 SHA1:
- ce280e93dc2dbe1c1ca10613144578357fe2899a 698 Packages
- de189e366426c4bf04a4d61267dd53675dded883 534 Packages.gz
+ fbc4c60f008f7057c4229aaf7b0f3629aa98ca83 2536 Packages
+ 8132108d8a4187b4b3655033377d4f588229a8de 1233 Packages.gz
 SHA256:
- a1a2b9ee9613689694a96721b71f3e045231f27b4b2d43a56ac24b050cd2c672 698 Packages
- 4fbce0c307ad266e8fc440550e0a7b84e49276d75bb46a22297fb316d863a8d9 534 Packages.gz
+ f14e96b70614beb87c80e4482f05458cf932509757d6df3cc7a661fd76940556 2536 Packages
+ ef3fc453706f1a6e32432a1da661d62c7b4067fd9775d5b583fae9eaca03b776 1233 Packages.gz
