@@ -2516,24 +2516,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/encore-lite/js.json
 
 Package: com.Axs.encore-lite
 Version: 0.5.5
-Architecture: iphoneos-arm64e
-Maintainer: px86
-Installed-Size: 42891
-Depends: firmware (>= 16.0), ellekit (>= 1.2), com.axs.appsyncunified | ai.akemi.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Filename: ./debs/com.Axs.encore-lite_0.5.5_iphoneos-arm64e.deb
-Size: 5505824
-MD5sum: 2dfe4ba5a5b9c9081ebd5b828eb4f44c
-SHA1: 8047e9d85801c91159b0366c8d3dc79ad405b940
-SHA256: 230e916a7b1d4bc778ecbbe3ab9a54de8393208801ae1df18d222f00ad94de33
-Section: Tweaks
-Description: 运行需要更新 iOS（最高 iOS 18）的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite让您的iPhone安装它，然后在手机上进行调整，以便打开。每次安装或更新后，这需要一点时间，在此之前打开应用程序会说明这一点。并非每个应用程序都能用。
-Author: px86
-Name: Encore Lite
-
-Package: com.Axs.encore-lite
-Version: 0.5.5
 Architecture: iphoneos-arm64
 Maintainer: px86
 Installed-Size: 42890
@@ -2550,41 +2532,23 @@ Description: 运行需要更新 iOS（最高 iOS 18）的 App Store 应用。像
 Author: px86
 Name: Encore Lite
 
-Package: com.Axs.encore-lite17
-Version: 0.4.15
-Architecture: iphoneos-arm64
-Maintainer: Encore-Lite iOS 17 port
-Installed-Size: 26943
-Depends: firmware (>= 17.0), firmware (<< 17.4), ellekit, com.axs.appsyncunified | ai.akemi.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite
-Filename: ./debs/com.Axs.encore-lite17_0.4.15_iphoneos-arm64.deb
-Size: 2783652
-MD5sum: be055201cbda40eb41545297e3029b96
-SHA1: 987b248818933f977562f3f4478bfcb0275c38db
-SHA256: 507f7c2de993e3944ccbe630681b39a85fa7e12bee3c14fad08c5b4cd98e866b
-Section: Tweaks
-Description: 在 iOS 17.0 至 17.3.1 上运行需要 iOS 18 的 App Store 应用。像往常一样从 App Store 获取应用，然后打开Encore Lite 并选择补丁。没有什么是自行修补的。从应用程序更新应用程序后存储它必须再次修补。并非每个应用程序都能用。
-Icon: https://axs66.github.io/pro/icon/encore-lite.png
-Name: Encore Lite (ios17专属)
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/encore-lite/js.json
-
-Package: com.Axs.encore-lite17
-Version: 0.4.15
+Package: com.Axs.encore-lite
+Version: 0.5.5
 Architecture: iphoneos-arm64e
-Maintainer: Encore-Lite iOS 17 port
-Installed-Size: 26944
-Depends: firmware (>= 17.0), firmware (<< 17.4), ellekit, com.axs.appsyncunified | ai.akemi.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite
-Filename: ./debs/com.Axs.encore-lite17_0.4.15_iphoneos-arm64e.deb
-Size: 2781360
-MD5sum: 7a8945c14f86ab607db81a6695beeeac
-SHA1: 134f39260dc13d8bf68334e44ce818757ef48b1a
-SHA256: fc22d67dbe14f54b6c2214895b2ffe0328db161bac00fe2d03a6390bf44bf110
+Maintainer: px86
+Installed-Size: 42891
+Depends: firmware (>= 16.0), ellekit (>= 1.2), com.axs.appsyncunified | ai.akemi.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/com.Axs.encore-lite_0.5.5_iphoneos-arm64e.deb
+Size: 5505824
+MD5sum: 2dfe4ba5a5b9c9081ebd5b828eb4f44c
+SHA1: 8047e9d85801c91159b0366c8d3dc79ad405b940
+SHA256: 230e916a7b1d4bc778ecbbe3ab9a54de8393208801ae1df18d222f00ad94de33
 Section: Tweaks
-Description: 在 iOS 17.0 至 17.3.1 上运行需要 iOS 18 的 App Store 应用。像往常一样从 App Store 获取应用，然后打开Encore Lite 并选择补丁。没有什么是自行修补的。从应用程序更新应用程序后存储它必须再次修补。并非每个应用程序都能用。
-Icon: https://axs66.github.io/pro/icon/encore-lite.png
-Name: Encore Lite (ios17专属)
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/encore-lite/js.json
+Description: 运行需要更新 iOS（最高 iOS 18）的 App Store 应用。像往常一样从App Store获取应用程序。Encore Lite让您的iPhone安装它，然后在手机上进行调整，以便打开。每次安装或更新后，这需要一点时间，在此之前打开应用程序会说明这一点。并非每个应用程序都能用。
+Author: px86
+Name: Encore Lite
 
 Package: com.Axs.eneko
 Version: 1.5.1
@@ -8095,29 +8059,6 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-64
-Architecture: iphoneos-arm64e
-Maintainer: Axs
-Installed-Size: 948
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: ./debs/com.axs.bigtime_5.2.0-64_iphoneos-arm64e.deb
-Size: 131530
-MD5sum: 02688b5ab734c8de3644118704e21ecd
-SHA1: faecb6406a70878c96a12a994cc9ae575dcb8954
-SHA256: 1c55a12cef636d4ec9b99969edc7040542be715a144df24a4ad7943dd5bced04
-Section: Axs-Tweaks
-Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
- * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
- * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
- * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
- * 4.支持浅色/深色染色强度与深浅模式覆盖;
- * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/bigtime.png
-Name: BigTime
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
-
-Package: com.axs.bigtime
-Version: 5.2.0-64
 Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 948
@@ -8140,16 +8081,16 @@ Name: BigTime
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
-Version: 5.2.0-66
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
+Version: 5.2.0-64
+Architecture: iphoneos-arm64e
+Maintainer: Axs
 Installed-Size: 948
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: ./debs/com.axs.bigtime_5.2.0-66_iphoneos-arm64.deb
-Size: 133724
-MD5sum: df6f10dcd4499a175af612fbde928c8e
-SHA1: 35039e208a6e9e11279b41a677ce526ad684dcd2
-SHA256: c240a8e0f4ae5b167f5ddc77bcf930db638686c4f664391e2e773348f9c4347f
+Filename: ./debs/com.axs.bigtime_5.2.0-64_iphoneos-arm64e.deb
+Size: 131530
+MD5sum: 02688b5ab734c8de3644118704e21ecd
+SHA1: faecb6406a70878c96a12a994cc9ae575dcb8954
+SHA256: 1c55a12cef636d4ec9b99969edc7040542be715a144df24a4ad7943dd5bced04
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -8157,7 +8098,7 @@ Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字
  * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
  * 4.支持浅色/深色染色强度与深浅模式覆盖;
  * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs <qiaozhani000@163.com>
+Author: Axs
 Icon: https://axs66.github.io/pro/icon/bigtime.png
 Name: BigTime
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
@@ -8186,16 +8127,16 @@ Name: BigTime
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
-Version: 5.2.0-68
-Architecture: iphoneos-arm64e
+Version: 5.2.0-66
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 948
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: ./debs/com.axs.bigtime_5.2.0-68_iphoneos-arm64e.deb
-Size: 132852
-MD5sum: 547290fece7e8fc83d7241626ef9e59c
-SHA1: 0d0a9ee5d40c4389b5f6af41b1fc8b20de65e8f7
-SHA256: 491927c7ec37304e2b9a119340e66d11e84485b8f806247a1f9772cc26318b78
+Filename: ./debs/com.axs.bigtime_5.2.0-66_iphoneos-arm64.deb
+Size: 133724
+MD5sum: df6f10dcd4499a175af612fbde928c8e
+SHA1: 35039e208a6e9e11279b41a677ce526ad684dcd2
+SHA256: c240a8e0f4ae5b167f5ddc77bcf930db638686c4f664391e2e773348f9c4347f
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -8219,6 +8160,29 @@ Size: 133678
 MD5sum: 98c70ec329bda5f129ea6f69cd4176ca
 SHA1: 89ca747b36aafd0d33f04f54e6d031c242ab67a6
 SHA256: c92e0cf782e8c865ed6f96f3400b29ca2d43bf957f5a11ab5fd340cdd852ff23
+Section: Axs-Tweaks
+Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
+ * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
+ * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
+ * 3.支持玻璃边缘、模糊、厚度、折射、高光和壁纸采样质量调节;
+ * 4.支持浅色/深色染色强度与深浅模式覆盖;
+ * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/bigtime.png
+Name: BigTime
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+
+Package: com.axs.bigtime
+Version: 5.2.0-68
+Architecture: iphoneos-arm64e
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 948
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
+Filename: ./debs/com.axs.bigtime_5.2.0-68_iphoneos-arm64e.deb
+Size: 132852
+MD5sum: 547290fece7e8fc83d7241626ef9e59c
+SHA1: 0d0a9ee5d40c4389b5f6af41b1fc8b20de65e8f7
+SHA256: 491927c7ec37304e2b9a119340e66d11e84485b8f806247a1f9772cc26318b78
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -8353,16 +8317,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-81
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1032
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
-Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm.deb
-Size: 145016
-MD5sum: 468272e7c218a941eb44c520a4c373f5
-SHA1: 48e5d662fbcd9b09cb365b69d98a799b21d9a9dc
-SHA256: 74e2d16047a341d9ab560c99bde5dec43c6e6c8f526ef6efca1ac5572c596531
+Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm64e.deb
+Size: 144500
+MD5sum: bcccf90e5b5852551b21807f1c75089a
+SHA1: 4ac80d151025d2a451c23461369b2aa636d46b00
+SHA256: 9fdc2194804ab4c7de25e6387e92ac993405eb38c45cdf017da041b8d61dee86
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -8377,16 +8341,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-81
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 1032
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.axs.screenlocktime
-Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm64e.deb
-Size: 144500
-MD5sum: bcccf90e5b5852551b21807f1c75089a
-SHA1: 4ac80d151025d2a451c23461369b2aa636d46b00
-SHA256: 9fdc2194804ab4c7de25e6387e92ac993405eb38c45cdf017da041b8d61dee86
+Filename: ./debs/com.axs.bigtime_5.2.0-81_iphoneos-arm.deb
+Size: 145016
+MD5sum: 468272e7c218a941eb44c520a4c373f5
+SHA1: 48e5d662fbcd9b09cb365b69d98a799b21d9a9dc
+SHA256: 74e2d16047a341d9ab560c99bde5dec43c6e6c8f526ef6efca1ac5572c596531
 Section: Axs-Tweaks
 Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
  * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
@@ -9533,15 +9497,15 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-11
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 664
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-11_iphoneos-arm64.deb
-Size: 86284
-MD5sum: 3a42d3a44122ce23c9fa091fe2c30dca
-SHA1: 2948fbd9b0136bf2cf8618ec2ad79fc42a839ece
-SHA256: 0797a9d18032a707c3e0ecd169c5a6c2075c8e6fa7ccd6029306bf7ab93b082c
+Filename: ./debs/com.axs.ipslog_5.2.0-11_iphoneos-arm64e.deb
+Size: 86198
+MD5sum: cf4e1cec3c41f691275a9b1b94175e3f
+SHA1: 09e82219c6c5f2058e8c848bcc2ee084344ada21
+SHA256: 6a1e85016388f5e8b21be03578b9c8990d367ca4f679306e4577bab8e8096c14
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索
@@ -9555,15 +9519,15 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-11
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
 Installed-Size: 664
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.axs.ipslog_5.2.0-11_iphoneos-arm64e.deb
-Size: 86198
-MD5sum: cf4e1cec3c41f691275a9b1b94175e3f
-SHA1: 09e82219c6c5f2058e8c848bcc2ee084344ada21
-SHA256: 6a1e85016388f5e8b21be03578b9c8990d367ca4f679306e4577bab8e8096c14
+Filename: ./debs/com.axs.ipslog_5.2.0-11_iphoneos-arm64.deb
+Size: 86284
+MD5sum: 3a42d3a44122ce23c9fa091fe2c30dca
+SHA1: 2948fbd9b0136bf2cf8618ec2ad79fc42a839ece
+SHA256: 0797a9d18032a707c3e0ecd169c5a6c2075c8e6fa7ccd6029306bf7ab93b082c
 Section: Axs-Tweaks
 Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快速定位崩溃原因。
  * 崩溃日志查看器：按进程聚合、按时间倒序、关键字搜索
@@ -11501,16 +11465,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-40
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1476
-Depends: mobilesubstrate, preferenceloader
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64.deb
-Size: 302884
-MD5sum: c7340d605b27ffaf08685183a7c07b80
-SHA1: 600ede7dfa2c9d98ce76b49dc6612fae632bba9c
-SHA256: 5acf6fc623b7d17e387b4cd18de408c064678080509ba97290120c9fbac3490e
+Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64e.deb
+Size: 303932
+MD5sum: c70a687c24c4b17c4135b5ee3c739776
+SHA1: 365f85395c21ea418f5b4ba2b997eeaf0af88086
+SHA256: 8925f453ba4b886ebb4746c53c1f2e257fa4a440b9e7f3402e413d1b46510293
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -11537,16 +11501,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-40
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhini000@163.com>
 Installed-Size: 1476
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.1)
+Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, com.susudear.stayshot,  com.axs.snapper3tag,  com.iosdump.shellx
-Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64e.deb
-Size: 303932
-MD5sum: c70a687c24c4b17c4135b5ee3c739776
-SHA1: 365f85395c21ea418f5b4ba2b997eeaf0af88086
-SHA256: 8925f453ba4b886ebb4746c53c1f2e257fa4a440b9e7f3402e413d1b46510293
+Filename: ./debs/com.axs.snapper4_5.2.0-40_iphoneos-arm64.deb
+Size: 302884
+MD5sum: c7340d605b27ffaf08685183a7c07b80
+SHA1: 600ede7dfa2c9d98ce76b49dc6612fae632bba9c
+SHA256: 5acf6fc623b7d17e387b4cd18de408c064678080509ba97290120c9fbac3490e
 Section: Axs-Tweaks
 Description: 这是一款截图工具。
  * 一、基本设置
@@ -13533,23 +13497,6 @@ Sponsor: thebigboss.org
 
 Package: com.iosdump.shellx
 Version: 5.2.0
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 7596
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_5.2.0_iphoneos-arm64e.deb
-Size: 3501128
-MD5sum: 2a545b712b43206148383aff4b526ad7
-SHA1: d0bf0472845551d202e9733f809fae070e4b8f29
-SHA256: f380d69c7becf60d817be4c46040904fe44e0f82fa6a48637804664d7717f11e
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 5.2.0
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 7628
@@ -13566,19 +13513,19 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 9.9.9
-Architecture: iphoneos-arm64
+Version: 5.2.0
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 14062
+Installed-Size: 7596
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_9.9.9_iphoneos-arm64.deb
-Size: 2364192
-MD5sum: 6825a8342f2ff86a74bbc994df9278a5
-SHA1: 65818ceb81e3e817a8b805ce26192ccfcde93623
-SHA256: 2f4fb9781f51c33a458ab7b3079f008f6ebfb508b8525dda96e0a78e5520e9f4
+Filename: ./debs/com.iosdump.shellx_5.2.0_iphoneos-arm64e.deb
+Size: 3501128
+MD5sum: 2a545b712b43206148383aff4b526ad7
+SHA1: d0bf0472845551d202e9733f809fae070e4b8f29
+SHA256: f380d69c7becf60d817be4c46040904fe44e0f82fa6a48637804664d7717f11e
 Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
 Name: SHELLX
 
@@ -13594,6 +13541,23 @@ Size: 2360952
 MD5sum: 5a721be7eee74bc797cac24367176a34
 SHA1: db3524abaeae2a35fcd184779dfb44dd93751529
 SHA256: 70e64c9184196f03f8112599fa3cf3aade0c528c95a8d9e31490e383cde8c29c
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 14062
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_9.9.9_iphoneos-arm64.deb
+Size: 2364192
+MD5sum: 6825a8342f2ff86a74bbc994df9278a5
+SHA1: 65818ceb81e3e817a8b805ce26192ccfcde93623
+SHA256: 2f4fb9781f51c33a458ab7b3079f008f6ebfb508b8525dda96e0a78e5520e9f4
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -14604,15 +14568,15 @@ Name: SystemX
 
 Package: com.xiangketang.akduafix
 Version: 0.1.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: xiangketang
-Installed-Size: 67
+Installed-Size: 360
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.xiangketang.akduafix_0.1.0_iphoneos-arm64.deb
-Size: 4316
-MD5sum: 49e521ed55a75bbc4d5759f52aa43a26
-SHA1: c99d3326e4394d394a84750819adcdf2a4db4361
-SHA256: 0da558d9ff8b398263f9c85a90104c3f289ebb1b97ed711b881c0152fd66828c
+Filename: ./debs/com.xiangketang.akduafix_0.1.0_iphoneos-arm64e.deb
+Size: 4164
+MD5sum: 3ee6f1234a50a2c9babb19524bb24f1c
+SHA1: e91d834b75ff587cee99aae554c2941b5bc52734
+SHA256: 9bd73cc635325034c3a2f8760bf6a998f9064c5f693264baf6af682436d00336
 Section: Tweaks
 Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
   原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
@@ -14625,15 +14589,15 @@ Name: 应用商店登录修复
 
 Package: com.xiangketang.akduafix
 Version: 0.1.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: xiangketang
-Installed-Size: 360
+Installed-Size: 67
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.xiangketang.akduafix_0.1.0_iphoneos-arm64e.deb
-Size: 4164
-MD5sum: 3ee6f1234a50a2c9babb19524bb24f1c
-SHA1: e91d834b75ff587cee99aae554c2941b5bc52734
-SHA256: 9bd73cc635325034c3a2f8760bf6a998f9064c5f693264baf6af682436d00336
+Filename: ./debs/com.xiangketang.akduafix_0.1.0_iphoneos-arm64.deb
+Size: 4316
+MD5sum: 49e521ed55a75bbc4d5759f52aa43a26
+SHA1: c99d3326e4394d394a84750819adcdf2a4db4361
+SHA256: 0da558d9ff8b398263f9c85a90104c3f289ebb1b97ed711b881c0152fd66828c
 Section: Tweaks
 Description: 修复「设置 / App Store 登录时报 连接 App Store ID 服务器时出错」。
   原因：iOS 17.2 的 akd 默认 User-Agent 为 akd/1.0 CFNetwork/1490.0.4 Darwin/23.2.0，Apple 的 gsa.apple.com（登录/认证端点）会对这条 UA 直接断开连接。实测同一请求换一个 UA 即恢复正常，问题不在账号、网络或越狱环境。
@@ -14849,14 +14813,14 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
 Package: org.coolstar.sileo
 Version: 5.2.0-30
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Filename: ./debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64e.deb
-Size: 2600344
-MD5sum: 20ac6bcf3bf754df93bbe44c829567ea
-SHA1: 8ec4f37d136af4a63a41dfad8cfa8acc31edf91d
-SHA256: 9f3ee74e3ebfd2781e4a67f269d80a6425513fd8754b9de8ffcd1db16396d84c
+Filename: ./debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64.deb
+Size: 2562648
+MD5sum: 72517ee27277e40a4b2c0b1724eccc26
+SHA1: 214fbc1806b83199c86b7ec79af2e783f4186336
+SHA256: 0cfa69d99bf10f83b89050c58b72eed23a0eff0c39641443d7cfa0700ffd2777
 Section: Axs-Tweaks
 Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
 Author: Amy While & Axs <me@anamy.gay>
@@ -14866,14 +14830,14 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
 Package: org.coolstar.sileo
 Version: 5.2.0-30
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Filename: ./debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64.deb
-Size: 2562648
-MD5sum: 72517ee27277e40a4b2c0b1724eccc26
-SHA1: 214fbc1806b83199c86b7ec79af2e783f4186336
-SHA256: 0cfa69d99bf10f83b89050c58b72eed23a0eff0c39641443d7cfa0700ffd2777
+Filename: ./debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64e.deb
+Size: 2600344
+MD5sum: 20ac6bcf3bf754df93bbe44c829567ea
+SHA1: 8ec4f37d136af4a63a41dfad8cfa8acc31edf91d
+SHA256: 9f3ee74e3ebfd2781e4a67f269d80a6425513fd8754b9de8ffcd1db16396d84c
 Section: Axs-Tweaks
 Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
 Author: Amy While & Axs <me@anamy.gay>
